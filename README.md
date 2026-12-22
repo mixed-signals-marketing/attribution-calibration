@@ -39,9 +39,9 @@ Evaluating whether improvements in advertising optimization metrics translate in
 
 ## Who this research serves
 
-**Advertisers:** Independent attribution auditing and commercial measurement accountability.
+**[Advertisers](advertisers/README.md):** Independent attribution auditing and commercial measurement accountability.
 
-**Publishers and advertising platforms:** Independent measurement partnerships, attribution credibility and conversion signal evaluation.
+**[Publishers and advertising platforms](publishers/README.md):** Independent measurement partnerships, attribution credibility and conversion signal evaluation.
 
 ## Research methodology
 
