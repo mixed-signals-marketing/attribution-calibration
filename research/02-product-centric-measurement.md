@@ -2,6 +2,19 @@
 
 *Product-Centric Attribution Calibration | Mixed Signals Research*
 
+## Contents
+
+- [2.1 — The commercial product as the foundation of measurement](#21--the-commercial-product-as-the-foundation-of-measurement)
+- [2.2 — The fundamental unit of attribution calibration](#22--the-fundamental-unit-of-attribution-calibration)
+- [2.3 — Commercial product differentiation](#23--commercial-product-differentiation)
+- [2.4 — Product event differentiation](#24--product-event-differentiation)
+- [2.5 — Media source differentiation](#25--media-source-differentiation)
+- [2.6 — Deconstructing media optimization through product events](#26--deconstructing-media-optimization-through-product-events)
+- [2.7 — Beyond conventional campaign optimization](#27--beyond-conventional-campaign-optimization)
+- [2.8 — The attribution calibration matrix](#28--the-attribution-calibration-matrix)
+- [2.9 — The granularity of measurement](#29--the-granularity-of-measurement)
+- [2.10 — Research limitations](#210--research-limitations)
+
 ## 2.1 — The commercial product as the foundation of measurement
 
 An advertiser purchases media exposure to influence customer behavior toward a commercial product.
