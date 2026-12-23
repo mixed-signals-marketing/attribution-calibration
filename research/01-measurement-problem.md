@@ -2,6 +2,17 @@
 
 *Product-Centric Attribution Calibration | Mixed Signals Research*
 
+## Contents
+
+- [1.1 — The commercial foundation of attribution](#11--the-commercial-foundation-of-attribution)
+- [1.2 — The attribution window as a measurable characteristic](#12--the-attribution-window-as-a-measurable-characteristic)
+- [1.3 — Distinct measurement clocks](#13--distinct-measurement-clocks)
+- [1.4 — Attribution eligibility and commercial accountability](#14--attribution-eligibility-and-commercial-accountability)
+- [1.5 — Measurement responsibility](#15--measurement-responsibility)
+- [1.6 — Research objectives](#16--research-objectives)
+- [1.7 — Research limitations and empirical validation](#17--research-limitations-and-empirical-validation)
+- [1.8 — Customer classification must precede attribution](#18--customer-classification-must-precede-attribution)
+
 ## 1.1 — The commercial foundation of attribution
 
 An advertiser purchases media exposure to influence customer behavior. The customer independently determines whether, when and how to engage with a commercial product. Attribution is the measurement system's interpretation of the relationship between media exposure and observed customer behavior.
