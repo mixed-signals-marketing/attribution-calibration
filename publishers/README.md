@@ -1,7 +1,11 @@
 # Mixed Signals | Publishers
-### Independent Measurement Partner for Advertising Platforms
+## BID SIGNAL OPTIMIZATION (BSO)
 
-**Different advertisers. Different commercial products. Why identical attribution rules?**
+### Independent measurement partner for advertising platforms
+
+*Powered by independent attribution recalibration.*
+
+**Improve the commercial relevance of conversion signals that inform advertising prediction models.**
 
 ## The measurement opportunity
 
@@ -26,7 +30,7 @@ Independent evaluation of the relationship between advertising platform performa
 
 The objective is to establish whether improvements in platform optimization metrics correspond to meaningful improvements in advertiser commercial performance.
 
-### 02 — Conversion Signal Optimization
+### 02 — Bid Signal Optimization
 
 Independent evaluation of conversion signals and their potential implications for advertising prediction and optimization models.
 
@@ -38,7 +42,11 @@ Independent evaluation of conversion signals and their potential implications fo
 
 Our research hypothesis:
 
-**The quality of advertising optimization depends, in part, on the quality of the conversion signals used to train its prediction models.**
+**The quality of advertising optimization depends, in part, on the commercial accuracy, temporal relevance and frequency of the conversion signals used to train its prediction models.**
+
+Measurement intelligence is not simply additional attributed or organic conversion data. It includes the measured relationship between product event timing, signal eligibility and the commercial outcome that the advertiser seeks.
+
+An independent comparison of advertiser-side product event windows, MMP attribution configurations and platform-specific conversion and optimization windows can identify potential signal suitability and timing gaps. Platform-level implementation and its effect on predictions require evaluation with the platform and participating advertisers.
 
 Attribution calibration and prediction model calibration are distinct measurement problems.
 
@@ -83,7 +91,7 @@ Statistical association is not proof of causality. Insufficient evidence is a va
 
 Claims of improved advertising effectiveness require appropriate empirical validation.
 
-See the [main research repository](../README.md), [licensing policy](../LICENSE.md) and [research disclosure boundaries](../DISCLOSURE.md).
+See the [Publisher FAQ](FAQ.md), [vendor assurance checklist](../VENDOR-ASSURANCE.md), [main research repository](../README.md), [licensing policy](../LICENSE.md) and [research disclosure boundaries](../DISCLOSURE.md).
 
 ---
 
