@@ -46,7 +46,7 @@ Each customer segment has a distinct commercial proposition. Dedicated landing p
 
 | Offering | Focus |
 |---|---|
-| **BSO for Web** | B2B and web-only advertising; web conversion events — *In progress* |
+| **BSO for Web** | B2B and web-only advertising; desktop web and mobile web conversion events — *In progress* |
 | **BSO for Android** | App installation and downstream conversion events |
 | **BSO for iOS — Flagship Offering** | App attribution, SKAN, conversion event calibration and bid signal optimization |
 
