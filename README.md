@@ -30,20 +30,27 @@ Advertising optimization should extend beyond changing what the customer sees to
 
 ## Our offerings
 
-| Offering | Commercial objective | FAQ |
-|---|---|---|
-| [Advertiser — Paid Media](advertiser-paid-media/README.md) | Optimize bid signals to improve conversions and CPA | [FAQ](advertiser-paid-media/FAQ.md) |
-| [Advertiser — Owned Media](advertiser-owned-media/README.md) | Optimize lifecycle communication and commercial conversions — *In progress* | [FAQ](advertiser-owned-media/FAQ.md) |
-| [Publishers and Advertising Platforms](publishers/README.md) | Enhance conversion signals for advertising prediction models | [FAQ](publishers/FAQ.md) |
-| [Advertising Agencies](agencies/README.md) | Improve client campaign optimization and scaling | [FAQ](agencies/FAQ.md) |
+**Five customer segments. Five distinct offerings. One measurement foundation.**
+
+| Customer segment | Offering | Commercial objective | FAQ |
+|---|---|---|---|
+| B2B and web-only advertisers | **BSO for Web** — *In progress* | Improve web conversions and CPA | *In progress* |
+| App advertisers | [BSO for Apps](advertiser-paid-media/README.md) | Improve in-app conversions and CPA | [FAQ](advertiser-paid-media/FAQ.md) |
+| Owned media teams | [Advertiser — Owned Media](advertiser-owned-media/README.md) — *In progress* | Optimize lifecycle communication and commercial conversions | [FAQ](advertiser-owned-media/FAQ.md) |
+| Publishers and advertising platforms | [BSO for Publishers](publishers/README.md) | Enhance conversion signals for advertising prediction models | [FAQ](publishers/FAQ.md) |
+| Advertising agencies | [BSO for Agencies](agencies/README.md) | Improve client campaign optimization and scaling | [FAQ](agencies/FAQ.md) |
+
+Each customer segment has a distinct commercial proposition. Dedicated landing pages, product scopes, pricing, risk mitigation and FAQs will reflect the needs of each audience. The shared measurement foundation remains unchanged.
 
 ### Bid Signal Optimization — Web and App
 
 | Offering | Focus |
 |---|---|
-| **BSO for Web** | Web conversion events — *In progress* |
+| **BSO for Web** | B2B and web-only advertising; web conversion events — *In progress* |
 | **BSO for Android** | App installation and downstream conversion events |
 | **BSO for iOS — Flagship Offering** | App attribution, SKAN, conversion event calibration and bid signal optimization |
+
+The dedicated web README and FAQ are in progress. The app offering currently uses the paid media documentation.
 
 ## Our measurement framework
 
