@@ -1,21 +1,74 @@
 # Mixed Signals
+
 ## BID SIGNAL OPTIMIZATION (BSO)
 
 *Powered by independent attribution recalibration.*
 
-**Independent research into improving the commercial relevance of conversion signals that inform advertising prediction models, with the objective of helping campaigns convert and scale more efficiently.**
+**Map the advertiser's conversion event lookback windows onto the publisher's optimization window to maximize conversions.**
 
-Bid Signal Optimization is the commercial offering. Product-centric attribution calibration, conversion signal evaluation and independent bidding performance auditing form its research foundation.
+**Optimize bid signals for a lower CPA and more efficient campaign scaling.**
 
-Our initial focus is mobile app advertising (Android and iOS). Owned media is a separate offering in development.
+Mixed Signals independently evaluates the commercial accuracy, temporal relevance and frequency of conversion signals used by advertising prediction models.
 
-## Our starting point
+Our measurement framework covers web and mobile app advertising, with a particular emphasis on iOS app advertising.
 
-An advertiser purchases media exposure to influence customer behavior. The customer independently determines whether, when and how to engage with a commercial product. Attribution is the measurement system's interpretation of the relationship between media exposure and observed customer behavior.
+## Our commercial perspective
+
+<div align="center">
+<h2>Customer</h2>
+<h3>↓</h3>
+<h2>Media Partner</h2>
+<h3>↓</h3>
+<h2>Conversion Events (CPA)</h2>
+<h3>↓</h3>
+<h2>Commercial Product</h2>
+</div>
+
+An advertiser purchases media exposure to influence customer behavior. The customer independently determines whether, when and how to engage with a commercial product.
+
+Advertising optimization should extend beyond changing what the customer sees to evaluating what the advertising platform learns.
+
+## Our offerings
+
+| Offering | Commercial objective | FAQ |
+|---|---|---|
+| [Advertiser — Paid Media](advertiser-paid-media/README.md) | Optimize bid signals to improve conversions and CPA | [FAQ](advertiser-paid-media/FAQ.md) |
+| [Advertiser — Owned Media](advertiser-owned-media/README.md) | Optimize lifecycle communication and commercial conversions — *In progress* | [FAQ](advertiser-owned-media/FAQ.md) |
+| [Publishers and Advertising Platforms](publishers/README.md) | Enhance conversion signals for advertising prediction models | [FAQ](publishers/FAQ.md) |
+| [Advertising Agencies](agencies/README.md) | Improve client campaign optimization and scaling | [FAQ](agencies/FAQ.md) |
+
+### Bid Signal Optimization — Web and App
+
+| Offering | Focus |
+|---|---|
+| **BSO for Web** | Web conversion events — *In progress* |
+| **BSO for Android** | App installation and downstream conversion events |
+| **BSO for iOS — Flagship Offering** | App attribution, SKAN, conversion event calibration and bid signal optimization |
+
+## Our measurement framework
+
+**There is no single attribution window that fits all media partners and all product events.**
+
+<div align="center">
+<p>Mixed Signals — Fundamental Unit of Attribution Calibration</p>
+<h2>Commercial Product</h2>
+<h3>×</h3>
+<h2>Product Event</h2>
+<h3>×</h3>
+<h2>Media Partner</h2>
+</div>
+
+Our research evaluates the relationship between:
+
+- Advertiser-specific product event lookback windows.
+- Measurement partner attribution windows.
+- Advertising platform conversion and optimization windows.
+
+Measurement intelligence is not simply providing more conversion data. It is enhancing the commercial relevance and temporal accuracy of the conversion signals available to advertising prediction models.
 
 ## Our research principles
 
-1. Media partner and attribution event classification are fundamental measurement requirements. Customer classification supports the interpretation of new, existing and reactivated customer events where relevant.
+1. Media partner and attribution event classification are fundamental measurement requirements.
 2. Attribution windows should reflect measurable relationships between commercial products, product events and media partners.
 3. Media interaction, app installation and commercial conversion represent distinct measurement clocks.
 4. Mandatory upstream product events constrain downstream conversion eligibility.
@@ -27,62 +80,53 @@ An advertiser purchases media exposure to influence customer behavior. The custo
 
 ## Our research areas
 
-### Media attribution calibration
+### Media Attribution Calibration
 
 Evaluating the relationship between media interactions and initial product events.
 
-### Product event calibration
+### Product Event Calibration
 
 Evaluating conversion latency, upstream and downstream event dependencies, and product-specific conversion windows.
 
 ### Bid Signal Optimization
 
-Investigating the commercial accuracy, temporal relevance and frequency of the conversion signals used by advertising prediction models.
+Mapping empirically observed product event lookback windows onto applicable measurement and advertising platform optimization windows to evaluate opportunities for conversion signal enhancement.
 
-The fundamental unit of evaluation remains **Commercial Product × Product Event × Media Partner**.
+### Independent Bidding Performance Auditing
 
-We compare empirically observed product event latency with the applicable advertiser measurement, mobile measurement partner (MMP) and advertising platform conversion or optimization windows. Each window's originating event and eligibility rules must be documented; the windows are not interchangeable.
-
-Retrospective evaluation identifies potential opportunities. Changes to live conversion settings, event selection or bidding require advertiser approval, platform feasibility and appropriate validation.
-
-### Independent bidding performance auditing
-
-Evaluating whether improvements in advertising optimization metrics translate into improvements in commercial outcomes.
-
-## Who this research serves
-
-| Offering | Commercial objective | Dedicated FAQ |
-|---|---|---|
-| [Advertiser — Paid Media](advertiser-paid-media/README.md) | Improve commercial conversions and acquisition efficiency within existing media investment. | [Paid Media FAQ](advertiser-paid-media/FAQ.md) |
-| [Advertiser — Owned Media](advertiser-owned-media/README.md) | Evaluate lifecycle communication timing and commercial conversion opportunities. **In progress.** | [Owned Media FAQ](advertiser-owned-media/FAQ.md) |
-| [Publishers and advertising platforms](publishers/README.md) | Improve conversion signal suitability and independently evaluate commercial performance. | [Publisher FAQ](publishers/FAQ.md) |
-| [Advertising agencies](agencies/README.md) | Complement existing campaign management with independent signal evaluation. | [Agency FAQ](agencies/FAQ.md) |
-
-[Shared vendor assurance and data governance checklist](VENDOR-ASSURANCE.md) — in progress.
-
-Each offering has a dedicated audience, scope and FAQ. The shared research foundation does not imply identical deliverables or implementation across all four offerings.
+Evaluating whether improvements in advertising optimization translate into increased commercial conversions, lower CPA and more efficient campaign scaling.
 
 ## Research chapters
 
-1. [The Attribution Measurement Problem](research/01-measurement-problem.md)
-2. [Product-Centric Measurement](research/02-product-centric-measurement.md)
-3. [Customer Identity](research/03-customer-identity.md)
-4. [Measurement Clocks](research/04-measurement-clocks.md)
-5. [Attribution Dependencies](research/05-event-dependencies.md)
-6. [Attribution Calibration](research/06-attribution-calibration.md)
-7. [Rolling Cohorts](research/07-rolling-cohorts.md)
-8. [Attribution Deconstruction](research/08-attribution-deconstruction.md)
-9. Bid Signal Optimization — **In progress**
-10. Bidding Performance Auditing — **In progress**
-11. Validation and Limitations — **In progress**
+| Chapter | Research |
+|---|---|
+| 01 | [The Attribution Measurement Problem](research/01-measurement-problem.md) |
+| 02 | [Product-Centric Measurement](research/02-product-centric-measurement.md) |
+| 03 | [Customer Identity](research/03-customer-identity.md) |
+| 04 | [Measurement Clocks](research/04-measurement-clocks.md) |
+| 05 | [Attribution Dependencies](research/05-event-dependencies.md) |
+| 06 | [Attribution Calibration](research/06-attribution-calibration.md) |
+| 07 | [Rolling Cohorts](research/07-rolling-cohorts.md) |
+| 08 | [Attribution Deconstruction](research/08-attribution-deconstruction.md) |
+| 09 | **Bid Signal Optimization** — In progress |
+| 10 | Bidding Performance Auditing — In progress |
+| 11 | Validation and Limitations — In progress |
 
-## Research methodology
+## Research methodology and validation
 
-This repository will contain mathematical frameworks, synthetic datasets, reproducible experiments, SQL examples, analytical notebooks and validation scenarios.
+Mixed Signals evaluates historical measurement data to identify commercial optimization opportunities.
+
+The initial assessment is retrospective and does not modify live campaigns, bidding mechanisms or optimization configurations.
+
+Subsequent implementation and testing are subject to advertiser approval, platform capabilities and empirical validation.
 
 Statistical association is not proof of causality. Insufficient evidence is a valid research finding.
 
-The proposed methodologies are subject to empirical validation. No confidential advertiser or publisher data will be published in this repository.
+## Vendor assurance
+
+Our shared [Vendor Assurance and Data Governance Checklist](VENDOR-ASSURANCE.md) covers privacy, vendor risk, data processing, consent, confidentiality and AI usage.
+
+*In progress.*
 
 ## Intellectual Property and Licensing
 
@@ -94,13 +138,9 @@ Software, analytical notebooks, datasets and other materials are governed by the
 
 Production implementations, proprietary calibration algorithms, commercial auditing workflows and confidential client information are not included in this repository.
 
-For commercial licensing and research partnerships, please contact Mixed Signals.
-
-See [licensing policy](LICENSE.md) and [disclosure boundaries](DISCLOSURE.md).
+See our [Licensing Policy](LICENSE.md) and [Research Disclosure Boundaries](DISCLOSURE.md).
 
 ---
-
-Advertisers can outsource media delivery. They cannot outsource measurement accountability.
 
 **Measure first. Attribute second. Optimize third.**
 
