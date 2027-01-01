@@ -37,6 +37,8 @@ One website. One media partner. One test campaign. 30 days. **$5,000 fixed asses
 
 These are exploratory offerings. Commercial scope, pricing and implementation feasibility will be determined through customer discussions, subject to available platform capabilities and advertiser measurement data.
 
+Advertisers interested in shopper and checkout audiences can also explore [Commerce & Checkout Media](../publishers/README.md#exploration--commerce--checkout-media).
+
 Planned enquiry address: `sales@mixedsignals.marketing`. Email activation and enquiry link testing are in progress.
 
 ## The measurement problem
