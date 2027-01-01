@@ -1,16 +1,25 @@
 # Mixed Signals | BSO for iOS Apps
 
-## Google App Campaigns (UAC) or Apple Search Ads — BSO Starter Pack
+## iOS BSO Starter Packs
 
 **Get more new customers from your existing iOS advertising investment.**
 
 Independent bid signal optimization, using your existing advertising and MarTech infrastructure.
 
+## Choose your starter pack
+
+| Starter pack | Advertising platform | Mixed Signals fee |
+|---|---|---:|
+| Google / Apple App Advertising | Google App Campaigns (UAC) or Apple Search Ads | **$7,500** |
+| Social App Advertising | Meta Ads, TikTok Ads, Snapchat Ads, Reddit Ads or Pinterest Ads | **$7,500** |
+
+Select one advertising platform per starter pack. Social platform eligibility is subject to the availability of app campaigns, supported optimization controls and MMP data.
+
 ## The starter pack
 
 | Component | Scope |
 |---|---|
-| Advertising platform | Google App Campaigns (UAC) or Apple Search Ads — choose one |
+| Advertising platform | One selected platform from the starter pack options above |
 | Measurement environment | iOS |
 | Commercial objective | New customer acquisition |
 | Scope | One iOS app, one media partner, one dedicated test campaign |
