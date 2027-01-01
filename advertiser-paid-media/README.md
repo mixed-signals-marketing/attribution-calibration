@@ -16,6 +16,12 @@ Our initial focus is Android and iOS app campaigns, with iOS as our flagship off
 
 One Android app. One test campaign. 30 days. **$5,000 fixed assessment fee**, plus the agreed media budget.
 
+## iOS BSO Starter Pack — Flagship Offering
+
+[**Google App Campaigns (UAC) or Apple Search Ads — iOS Starter Pack**](ios/README.md)
+
+One iOS app. One media partner. One test campaign. 30 days. **$7,500 fixed assessment fee**, plus the agreed media budget.
+
 ## The measurement problem
 
 An advertiser purchases media exposure to influence customer behavior. The customer independently determines whether, when and how to engage with a commercial product.
