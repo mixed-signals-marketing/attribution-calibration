@@ -52,7 +52,7 @@ No. We identify and quantify potential improvement opportunities. Commercial imp
 
 ### Can we purchase this as a productized engagement for multiple clients?
 
-Yes. Each standard starter pack covers one advertiser, one selected media partner and one dedicated test campaign. The fee is $5,000 for Android or Web, or $7,500 for iOS, plus $15,000 in planned test media spend. Private agency volume pricing is available for recurring client engagements or agreed volume commitments.
+Yes. Each standard starter pack covers one advertiser, one selected media partner and one dedicated test campaign. The fee is $5,000 for Android or Web, or $7,500 for iOS, plus an illustrative $15,000 in test media spend. Actual test budgets are agreed following historical performance and expenditure assessments. Private agency volume pricing is available for recurring client engagements or agreed volume commitments.
 
 ### Do you offer reseller, referral or white-label arrangements?
 
