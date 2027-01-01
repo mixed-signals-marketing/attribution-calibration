@@ -32,7 +32,7 @@ Advertising optimization should extend beyond changing what the customer sees to
 
 ## Our offerings
 
-**Five customer segments. Five distinct offerings. One measurement foundation.**
+**Six customer segments. One measurement foundation.**
 
 | Customer segment | Offering | Commercial objective | FAQ |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Advertising optimization should extend beyond changing what the customer sees to
 | Owned media teams | [Owned Media Optimization](advertiser-owned-media/README.md) — *In progress* | Improve commercial conversions from lifecycle communications | [FAQ](advertiser-owned-media/FAQ.md) |
 | Publishers and advertising platforms | [BSO for Publishers — $15,000 Starter Pack](publishers/README.md) | Enhance conversion signals for advertising prediction models | [FAQ](publishers/FAQ.md) |
 | Advertising agencies | [BSO for Agencies — $5,000 / $7,500 Starter Packs](agencies/README.md) | Improve client campaign optimization and scaling | [FAQ](agencies/FAQ.md) |
+| Affiliate networks and affiliate partners | [Affiliate Conversion Optimization](affiliates/README.md) — *Exploratory* | Improve eligible, commissionable conversions | [FAQ](affiliates/FAQ.md) |
 
 Each customer segment has a distinct commercial proposition. Dedicated landing pages, product scopes, pricing, risk mitigation and FAQs will reflect the needs of each audience. The shared measurement foundation remains unchanged.
 
