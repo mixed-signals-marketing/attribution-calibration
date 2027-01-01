@@ -8,7 +8,7 @@
 
 Optimize bid signals for a lower cost per new customer (CPNC) and more efficient campaign scaling.
 
-Our initial focus is Android and iOS app campaigns, with iOS as our flagship offering. A separate BSO for Web product is in development. The commercial objective is to identify opportunities to generate more valuable conversions within existing media investment.
+Our offerings cover Android and iOS app campaigns, with iOS as our flagship offering, as well as desktop web, mobile device web and gaming devices web. The commercial objective is to identify opportunities to generate more valuable conversions within existing media investment.
 
 ## Android BSO Starter Pack
 
@@ -21,6 +21,12 @@ One Android app. One media partner. One test campaign. 30 days. **$5,000 fixed a
 [**iOS Starter Packs — Google App Campaigns (UAC), Apple Search Ads or Social App Advertising**](ios/README.md) · [iOS FAQ](ios/FAQ.md)
 
 One iOS app. One media partner. One test campaign. 30 days. **$7,500 fixed assessment fee**, plus the agreed media budget.
+
+## Web BSO Starter Pack
+
+[**Web Starter Packs — Google Search Ads or Paid Social**](web/README.md) · [Web FAQ](web/FAQ.md)
+
+One website. One media partner. One test campaign. 30 days. **$5,000 fixed assessment fee**, plus the agreed media budget.
 
 ## The measurement problem
 
@@ -119,7 +125,7 @@ The proprietary analytical process and supporting calculation methods are retain
 
 The initial assessment does not change live bids, budgets, event streams, campaign settings or learning phases. Any subsequent implementation and testing must be approved by the advertiser and coordinated with its agency, measurement and platform partners. Revised reporting alone does not increase commercial conversions.
 
-Final scope, delivery timeline and commercial terms are **in progress**.
+The dedicated Android, iOS and Web starter pack pages define their proposed scope, fees, test duration and deliverables. Engagement-specific data availability and terms must be confirmed before work begins.
 
 ## Our independence
 
