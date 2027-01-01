@@ -18,6 +18,26 @@ A registration event for a remittance product is not the same as a registration 
 
 Attribution rules should reflect the observed relationship between the customer, the commercial product, the product event and the media source.
 
+## Attribution and conversion windows
+
+**Are your existing conversion windows optimal for your commercial product and conversion events?**
+
+| Media partner | Illustrative attribution windows |
+|---|---|
+| Google Ads | 30-day click, 7-day click, 1-day view |
+| Apple Ads | 30-day tap, 7-day tap |
+| Meta Ads | 7-day click, 1-day view |
+| TikTok Ads | 7-day click, 1-day view |
+| Snapchat Ads | 30-day click, 7-day click, 1-day view |
+| Reddit Ads | 7-day click, 1-day view |
+| CTV — Amazon Ads, Roku, Samba TV | 30-day view |
+
+These are illustrative windows, not verified platform defaults or a claim that every setting is available for every campaign. CTV is a future offering.
+
+There is no single conversion window that fits all media partners and all product events.
+
+Mixed Signals independently evaluates existing conversion windows to identify opportunities for better bid signals, more commercial conversions and lower acquisition costs within existing media budgets.
+
 ## Our areas of independent measurement
 
 ### 01 — Media Attribution Calibration
