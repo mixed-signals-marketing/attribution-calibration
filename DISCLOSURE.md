@@ -12,10 +12,11 @@ Mixed Signals follows an open research, proprietary implementation model.
 ## Proprietary implementation
 
 - Production calibration algorithms, model selection routines and decision thresholds.
-- Exception handling, automation and complete commercial auditing workflows.
+- Proprietary commercial assessment criteria, analytical procedures, optimization recommendations, implementation specifications and complete delivery workflows.
+- Exception handling, automation and other production implementation details.
 - Client-specific findings, confidential information and proprietary benchmarks, subject to contractual data rights.
 
-Public examples will use synthetic or appropriately authorized data. No confidential advertiser, publisher or employer data will be published. Research hypotheses will be distinguished from empirically validated findings.
+Public examples will use synthetic or appropriately authorized data. Public research documents explain the measurement problem and general principles; the commercial assessment process and implementation guidance are not published. No confidential advertiser, publisher or employer data will be published. Research hypotheses will be distinguished from empirically validated findings.
 
 Publication of a methodology does not establish exclusive rights over its underlying ideas. Proprietary implementation details must remain outside the public repository.
 
