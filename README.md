@@ -4,13 +4,15 @@
 
 *Powered by independent attribution recalibration.*
 
-**Map the advertiser's conversion event lookback windows onto the publisher's optimization window to maximize conversions.**
+**Get more commercial conversions from your existing advertising investment.**
 
-**Optimize bid signals for a lower CPA and more efficient campaign scaling.**
+**Optimize bid signals for a lower cost per new customer (CPNC), lower cost per acquisition (CPA) and more efficient campaign scaling.**
 
-Mixed Signals independently evaluates the commercial accuracy, temporal relevance and frequency of conversion signals used by advertising prediction models.
+Mixed Signals independently evaluates the measurement inputs informing advertising optimization and identifies opportunities to improve commercial performance.
 
-Our measurement framework covers web and mobile app advertising, with a particular emphasis on iOS app advertising.
+Our objective is to improve conversion performance before recommending additional media expenditure. Once improvement is validated, advertisers can evaluate whether to maintain conversion volume at lower expenditure or scale efficiently.
+
+Our measurement foundation applies to paid and owned media. Our paid media offerings distinguish desktop and mobile web, Android apps and iOS apps, with a particular emphasis on iOS app advertising.
 
 ## Our commercial perspective
 
@@ -34,13 +36,15 @@ Advertising optimization should extend beyond changing what the customer sees to
 
 | Customer segment | Offering | Commercial objective | FAQ |
 |---|---|---|---|
-| B2B and web-only advertisers | **BSO for Web** — *In progress* | Improve web conversions and CPA | *In progress* |
+| B2B and web-only advertisers | **BSO for Web** — *In progress* | Improve web conversions and acquisition efficiency | *In progress* |
 | App advertisers | [BSO for Apps](advertiser-paid-media/README.md) | Improve in-app conversions and CPA | [FAQ](advertiser-paid-media/FAQ.md) |
-| Owned media teams | [Advertiser — Owned Media](advertiser-owned-media/README.md) — *In progress* | Optimize lifecycle communication and commercial conversions | [FAQ](advertiser-owned-media/FAQ.md) |
+| Owned media teams | [Owned Media Optimization](advertiser-owned-media/README.md) — *In progress* | Improve commercial conversions from lifecycle communications | [FAQ](advertiser-owned-media/FAQ.md) |
 | Publishers and advertising platforms | [BSO for Publishers](publishers/README.md) | Enhance conversion signals for advertising prediction models | [FAQ](publishers/FAQ.md) |
 | Advertising agencies | [BSO for Agencies](agencies/README.md) | Improve client campaign optimization and scaling | [FAQ](agencies/FAQ.md) |
 
 Each customer segment has a distinct commercial proposition. Dedicated landing pages, product scopes, pricing, risk mitigation and FAQs will reflect the needs of each audience. The shared measurement foundation remains unchanged.
+
+**Optimize individually. Report collectively.** Evaluate commercial performance by media partner and measurement environment while retaining appropriate consolidated leadership reporting.
 
 ### Bid Signal Optimization — Web and App
 
@@ -65,13 +69,9 @@ The dedicated web README and FAQ are in progress. The app offering currently use
 <h2>Media Partner</h2>
 </div>
 
-Our research evaluates the relationship between:
+Our public research explains why independent attribution evaluation matters for commercially accountable measurement. Our commercial engagements use a proprietary assessment process to translate existing measurement data into actionable optimization recommendations.
 
-- Advertiser-specific product event lookback windows.
-- Measurement partner attribution windows.
-- Advertising platform conversion and optimization windows.
-
-Measurement intelligence is not simply providing more conversion data. It is enhancing the commercial relevance and temporal accuracy of the conversion signals available to advertising prediction models.
+Measurement intelligence is not simply providing more data. It is making existing measurement data more commercially useful.
 
 ## Our research principles
 
@@ -97,7 +97,7 @@ Evaluating conversion latency, upstream and downstream event dependencies, and p
 
 ### Bid Signal Optimization
 
-Mapping empirically observed product event lookback windows onto applicable measurement and advertising platform optimization windows to evaluate opportunities for conversion signal enhancement.
+Independent assessment of the measurement inputs informing advertising optimization, with recommendations tailored to each media partner and measurement environment.
 
 ### Independent Bidding Performance Auditing
 
@@ -123,7 +123,7 @@ Evaluating whether improvements in advertising optimization translate into incre
 
 Mixed Signals evaluates historical measurement data to identify commercial optimization opportunities.
 
-The initial assessment is retrospective and does not modify live campaigns, bidding mechanisms or optimization configurations.
+The initial assessment is retrospective and does not modify live campaigns, bidding mechanisms or optimization configurations. The initial commercial objective is improved performance at comparable expenditure; subsequent budget decisions follow validated results.
 
 Subsequent implementation and testing are subject to advertiser approval, platform capabilities and empirical validation.
 
