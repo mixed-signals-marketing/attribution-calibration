@@ -32,7 +32,15 @@ Yes, subject to advertiser approval. The test budget may be allocated from exist
 
 ### What data do I need to share?
 
-Relevant authorized historical web and campaign data for the agreed scope, plus test campaign data, through your existing web measurement stack. The historical observation period and secure sharing arrangements are agreed before work begins.
+Relevant authorized historical web customer attribution and campaign data, plus test campaign data, through your existing web measurement stack.
+
+Accepted data sources include:
+
+- Adobe Analytics data exports.
+- GA4 web attribution and event tables available in Snowflake or Google Cloud (including BigQuery).
+- Other commercially available web analytics packages, including front-end and server-to-server implementations.
+
+The historical observation period and secure sharing arrangements are agreed before work begins.
 
 ### Do I need to change my measurement stack?
 
