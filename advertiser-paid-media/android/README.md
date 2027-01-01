@@ -1,19 +1,28 @@
 # Mixed Signals | BSO for Android Apps
 
-## Google App Campaigns (UAC) — BSO Starter Pack
+## Android BSO Starter Packs
 
 **Get more new customers from your existing Android advertising investment.**
 
 Independent bid signal optimization, using your existing advertising and MarTech infrastructure.
 
+## Choose your starter pack
+
+| Starter pack | Advertising platform | Mixed Signals fee |
+|---|---|---:|
+| Google App Advertising | Google App Campaigns (UAC) | **$5,000** |
+| Social App Advertising | Meta Ads, TikTok Ads, Snapchat Ads, Reddit Ads or Pinterest Ads | **$5,000** |
+
+Select one advertising platform per starter pack. Social platform eligibility is subject to the availability of app campaigns, supported optimization controls and MMP data.
+
 ## The starter pack
 
 | Component | Scope |
 |---|---|
-| Advertising platform | Google Ads — App Campaigns (UAC) |
+| Advertising platform | One selected platform from the starter pack options above |
 | Measurement environment | Android |
 | Commercial objective | New customer acquisition |
-| Scope | One Android app, one dedicated test campaign |
+| Scope | One Android app, one media partner, one dedicated test campaign |
 | Data sharing | Historical and test campaign data sharing through the advertiser's MMP |
 | Test campaign duration | 30 days |
 | Daily media budget | $500 |
@@ -53,7 +62,7 @@ Performance projections are not guarantees. Commercial results are evaluated aga
 
 **BSO Starter Pack — $5,000**
 
-Confirm the Android app, commercial objective, data availability, test budget and engagement scope.
+Confirm the Android app, selected media partner, commercial objective, data availability, test budget and engagement scope.
 
 [Android Starter Pack FAQ](FAQ.md) · [Paid media offering](../README.md) · [General paid media FAQ](../FAQ.md) · [Research and methodology](../../README.md)
 
