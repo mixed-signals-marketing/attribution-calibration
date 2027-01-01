@@ -72,7 +72,7 @@ Mixed Signals does not purchase media, take over client campaign management or o
 
 The starter pack fees are published above. Reseller or referral arrangements, white-label delivery, client ownership safeguards, reporting formats and any volume discounts are agreed privately before commissioning.
 
-For clients in commerce or checkout media, see our exploratory [Commerce & Checkout Media offering](../publishers/README.md#exploration--commerce--checkout-media).
+For clients in commerce or checkout media, see our exploratory [Commerce & Checkout Media offering](../commerce-checkout-media/README.md).
 
 See the [Agency FAQ](FAQ.md), [vendor assurance checklist](../VENDOR-ASSURANCE.md) and [main research repository](../README.md).
 
