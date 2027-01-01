@@ -18,11 +18,11 @@ No. Mixed Signals does not operate or develop the publisher's proprietary biddin
 
 ### Is measurement intelligence simply more conversion data?
 
-No. More events, including competing media attribution or organic activity, do not necessarily resolve a signal suitability problem. The commercial accuracy, temporal relevance, eligibility and frequency of available signals should be evaluated.
+No. Additional conversion data alone does not necessarily improve advertising optimization. We independently evaluate measurement suitability in relation to the advertiser's commercial objectives.
 
 ### How can BSO help a publisher's advertisers?
 
-It can identify potential mismatches between observed product event timing and existing attribution or optimization configurations. Feasible recommendations can then be evaluated with the platform and participating advertisers.
+It can identify commercially relevant opportunities to improve existing measurement and optimization configurations. Feasible recommendations can then be evaluated with the platform and participating advertisers.
 
 ### Why evaluate different commercial products and events separately?
 
@@ -48,7 +48,7 @@ No. The initial work is based on observable data, applicable settings and docume
 
 ### How do you evaluate attribution and conversion window recommendations?
 
-We compare observed product event behavior with the relevant MMP and media partner measurement and optimization configurations, preserving each originating timestamp. Recommendations are distinct from claims of causal improvement.
+We assess the relevant existing measurement and optimization configurations using a proprietary process. Recommendations are distinct from claims of causal improvement, which require appropriate validation.
 
 ### Can you demonstrate improved advertising performance to advertisers?
 
