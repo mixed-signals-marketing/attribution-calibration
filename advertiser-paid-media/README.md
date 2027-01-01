@@ -12,13 +12,13 @@ Our initial focus is Android and iOS app campaigns, with iOS as our flagship off
 
 ## Android BSO Starter Pack
 
-[**Google App Campaigns (UAC) — Android Starter Pack**](android/README.md) · [Android FAQ](android/FAQ.md)
+[**Android Starter Packs — Google App Campaigns (UAC) or Social App Advertising**](android/README.md) · [Android FAQ](android/FAQ.md)
 
-One Android app. One test campaign. 30 days. **$5,000 fixed assessment fee**, plus the agreed media budget.
+One Android app. One media partner. One test campaign. 30 days. **$5,000 fixed assessment fee**, plus the agreed media budget.
 
 ## iOS BSO Starter Pack — Flagship Offering
 
-[**Google App Campaigns (UAC) or Apple Search Ads — iOS Starter Pack**](ios/README.md) · [iOS FAQ](ios/FAQ.md)
+[**iOS Starter Packs — Google App Campaigns (UAC), Apple Search Ads or Social App Advertising**](ios/README.md) · [iOS FAQ](ios/FAQ.md)
 
 One iOS app. One media partner. One test campaign. 30 days. **$7,500 fixed assessment fee**, plus the agreed media budget.
 
