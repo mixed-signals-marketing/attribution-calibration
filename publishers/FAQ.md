@@ -76,7 +76,7 @@ The fixed Publisher BSO Starter Pack fee is **$15,000**, covering two participat
 
 ### Do you support commerce and checkout media?
 
-This is an exploratory offering for businesses monetizing shopper audiences. Scope, feasibility and pricing are in development. See [Commerce & Checkout Media](README.md#exploration--commerce--checkout-media).
+This is an exploratory offering for businesses monetizing shopper audiences. Scope, feasibility and pricing are in development. See [Commerce & Checkout Media](../commerce-checkout-media/README.md).
 
 ### How are advertiser data, publisher data and confidential information protected?
 
