@@ -4,9 +4,11 @@
 
 *Powered by independent attribution recalibration.*
 
-**Improve the commercial relevance of the conversion signals informing your advertising prediction models.**
+**Get more new customers from your existing media investment.**
 
-Our initial focus is Android and iOS app campaigns. The commercial objective is to identify opportunities to generate more valuable conversions within existing media investment and establish evidence for subsequent scaling.
+Optimize bid signals for a lower cost per new customer (CPNC) and more efficient campaign scaling.
+
+Our initial focus is Android and iOS app campaigns, with iOS as our flagship offering. A separate BSO for Web product is in development. The commercial objective is to identify opportunities to generate more valuable conversions within existing media investment.
 
 ## The measurement problem
 
@@ -40,13 +42,13 @@ A downstream conversion cannot qualify through a mandatory upstream event that h
 
 ### 03 — Bid Signal Optimization
 
-Independent evaluation of the commercial relevance, temporal availability and frequency of product event signals.
+Independent assessment of the conversion signals informing advertising optimization and opportunities to improve commercial performance.
 
-- Compare observed event latency with the current MMP attribution configuration and the advertising platform's conversion and optimization windows.
-- Distinguish the ad interaction, attributed installation or first-open, and commercial event clocks.
-- Evaluate upstream and downstream signals, including registration, first commercial conversion and repeat commercial activity.
-- Identify potential gaps between observed commercial events and events eligible under the applicable optimization configuration.
-- Recommend feasible changes to measurement settings or signal selection, subject to platform capabilities.
+- Evaluate existing measurement and advertising configurations using our proprietary assessment process.
+- Identify commercially relevant optimization opportunities for each media partner and measurement environment.
+- Recommend feasible improvements, subject to platform capabilities and empirical validation.
+
+The detailed assessment process and decision rules are not published.
 
 ### 04 — Bidding Performance Auditing
 
@@ -58,6 +60,8 @@ Independent evaluation of the relationship between advertising optimization obje
 - Alignment between bidding objectives and advertiser business objectives.
 
 An improvement in an advertising optimization metric does not necessarily represent an improvement in commercial performance.
+
+Evaluate acquisition efficiency separately by media partner and measurement environment. Retain consolidated management reporting where appropriate. The objective is to improve actual new customer acquisition at comparable expenditure before evaluating incremental budget reduction or scaling.
 
 ## Our measurement framework
 
@@ -73,10 +77,11 @@ Customer and conversion identifiers, event timestamps and event chronology form 
 
 The initial engagement is a retrospective, read-only assessment using authorized existing measurement records. Its proposed outputs are:
 
-- A product event and media partner calibration matrix, including measurement clock definitions.
-- A comparison of observed event volumes and current attribution and optimization eligibility.
-- An independently recalibrated advertiser attribution report, with reconciled cohorts and clearly stated limitations.
-- A prioritized set of recommendations and, where feasible, a validation plan.
+- A commercial measurement assessment for the agreed products, events, media partners and environments.
+- A prioritized report on opportunities for improvement, including an independent assessment of current configurations and limitations.
+- Actionable recommendations and, where feasible, a validation plan.
+
+The proprietary analytical process and supporting calculation methods are retained by Mixed Signals.
 
 The initial assessment does not change live bids, budgets, event streams, campaign settings or learning phases. Any subsequent implementation and testing must be approved by the advertiser and coordinated with its agency, measurement and platform partners. Revised reporting alone does not increase commercial conversions.
 
