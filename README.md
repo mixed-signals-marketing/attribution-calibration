@@ -36,7 +36,7 @@ Advertising optimization should extend beyond changing what the customer sees to
 
 | Customer segment | Offering | Commercial objective | FAQ |
 |---|---|---|---|
-| B2B and web-only advertisers | **BSO for Web** — *In progress* | Improve web conversions and acquisition efficiency | *In progress* |
+| B2B and web-only advertisers | [BSO for Web](advertiser-paid-media/web/README.md) | Improve web conversions and acquisition efficiency | [FAQ](advertiser-paid-media/web/FAQ.md) |
 | App advertisers | [BSO for Apps](advertiser-paid-media/README.md) | Improve in-app conversions and CPA | [FAQ](advertiser-paid-media/FAQ.md) |
 | Owned media teams | [Owned Media Optimization](advertiser-owned-media/README.md) — *In progress* | Improve commercial conversions from lifecycle communications | [FAQ](advertiser-owned-media/FAQ.md) |
 | Publishers and advertising platforms | [BSO for Publishers](publishers/README.md) | Enhance conversion signals for advertising prediction models | [FAQ](publishers/FAQ.md) |
@@ -50,11 +50,11 @@ Each customer segment has a distinct commercial proposition. Dedicated landing p
 
 | Offering | Focus |
 |---|---|
-| **BSO for Web** | B2B and web-only advertising; desktop web and mobile web conversion events — *In progress* |
+| [**BSO for Web**](advertiser-paid-media/web/README.md) | Desktop web, mobile device web, gaming devices web — Google Search Ads or Social Advertising — $5,000 Starter Pack |
 | [**BSO for Android**](advertiser-paid-media/android/README.md) | Google App Campaigns (UAC) or Social App Advertising — $5,000 BSO Starter Pack |
 | [**BSO for iOS — Flagship Offering**](advertiser-paid-media/ios/README.md) | Google App Campaigns (UAC), Apple Search Ads or Social App Advertising — $7,500 BSO Starter Pack |
 
-The dedicated web README and FAQ are in progress. Android and iOS have dedicated starter packs.
+Web, Android and iOS each have dedicated starter packs and FAQs.
 
 ## Our measurement framework
 
