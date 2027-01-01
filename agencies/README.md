@@ -10,16 +10,16 @@ Mixed Signals is developing a dedicated offering for small and medium-sized adve
 
 ## The commercial opportunity
 
-Campaign performance depends in part on the commercial suitability and temporal relevance of the signals informing platform optimization. An agency can deliver additional measurement intelligence to its clients by independently evaluating product event timing and existing conversion configurations.
+An agency can deliver additional measurement intelligence to its clients by independently evaluating the measurement inputs informing existing advertising optimization. Our objective is to identify opportunities to improve client performance within existing media budgets.
 
 Our objective is to help agencies identify opportunities for conversion improvement and scaling, without competing for their media management responsibilities.
 
 ## Proposed product scope
 
 - Independent analysis of authorized advertiser event and attribution data.
-- Product event and media partner-specific calibration and mapping to existing MMP and platform windows.
-- Evaluation of commercially relevant upstream and downstream optimization signals.
-- Independent cohort-based reporting and actionable recommendations.
+- Independent assessment of existing measurement and optimization configurations using our proprietary process.
+- Identification of commercial improvement opportunities for individual media partners and measurement environments.
+- Independent performance reporting and actionable recommendations.
 - A validation plan to be agreed with the agency and advertiser.
 
 The initial assessment is retrospective and does not modify live campaigns. Recommendations may be implemented only through the authorized advertiser, agency and platform teams after appropriate review.
