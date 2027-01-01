@@ -72,7 +72,7 @@ See the [public research repository](../README.md). Proprietary production algor
 
 ### What are the commercial scope, pricing and partnership terms?
 
-The fixed Publisher BSO Starter Pack fee is **$15,000**, covering two participating advertisers and two dedicated 30-day test campaigns. Planned media spend is $30,000 ($500 per day per campaign), separate from the fee. Combined planned engagement investment is $45,000. Access, campaign responsibilities and engagement-specific terms are agreed before commissioning.
+The fixed Publisher BSO Starter Pack fee is **$15,000**, covering two participating advertisers and two dedicated 30-day test campaigns. Illustrative media spend is $30,000 ($500 per day per campaign), separate from the fee. Illustrative combined engagement investment is $45,000. Actual test budgets are agreed following historical performance and expenditure assessments. Access, campaign responsibilities and engagement-specific terms are agreed before commissioning.
 
 ### Do you support commerce and checkout media?
 
