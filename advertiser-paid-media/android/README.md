@@ -14,7 +14,7 @@ Independent bid signal optimization, using your existing advertising and MarTech
 | Measurement environment | Android |
 | Commercial objective | New customer acquisition |
 | Scope | One Android app, one dedicated test campaign |
-| Data sharing | Relevant historical app and campaign data, plus test campaign data |
+| Data sharing | Historical and test campaign data sharing through the advertiser's MMP |
 | Test campaign duration | 30 days |
 | Daily media budget | $500 |
 | Total planned test media spend | $15,000 |
@@ -35,11 +35,11 @@ Media expenditure is paid directly by the advertiser to the advertising platform
 
 ## Data sharing and existing infrastructure
 
-The advertiser provides all relevant authorized historical app and advertising campaign data for the agreed scope, together with test campaign data throughout the engagement.
+The advertiser shares all relevant authorized historical app and campaign data for the agreed scope, together with test campaign data throughout the engagement, through its existing MMP.
 
 The historical observation period, data access, required records and secure sharing arrangements are agreed before the assessment begins. See our [vendor assurance checklist](../../VENDOR-ASSURANCE.md).
 
-The assessment is measurement-vendor agnostic. It uses the advertiser's existing MarTech stack and available data; no particular measurement provider, new SDK or software purchase is required.
+The assessment is MMP-vendor agnostic. It uses the advertiser's existing MMP and MarTech stack; no new SDK, MMP replacement or software purchase is required.
 
 ## Risk mitigation
 
