@@ -30,7 +30,7 @@ All three browser-based measurement environments are included, subject to suffic
 | Measurement environment | Desktop web, mobile device web, gaming devices web |
 | Commercial objective | Increased commercial conversions |
 | Scope | One website, one media partner, one dedicated test campaign |
-| Data sharing | Historical and test campaign data through the advertiser's existing web measurement stack |
+| Data sharing | Historical and test campaign web attribution data through the advertiser's existing analytics and data warehouse environments |
 | Test campaign duration | 30 days |
 | Illustrative daily media budget | $500 |
 | Illustrative test media spend (30 days) | $15,000 |
@@ -54,7 +54,13 @@ The $500 daily media budget is illustrative. Actual test campaign budgets are ag
 
 ## Data sharing and existing infrastructure
 
-The advertiser shares all relevant authorized historical web and advertising campaign data for the agreed scope, together with test campaign data throughout the engagement, through its existing web measurement stack.
+The advertiser shares all relevant authorized historical web customer attribution and advertising campaign data for the agreed scope, together with test campaign data throughout the engagement, through its existing web measurement stack.
+
+Accepted data sources include:
+
+- Adobe Analytics data exports.
+- GA4 web attribution and event tables available in Snowflake or Google Cloud (including BigQuery).
+- Other commercially available web analytics packages, including front-end and server-to-server implementations.
 
 The historical observation period, data access, required records and secure sharing arrangements are agreed before the assessment begins. See our [vendor assurance checklist](../../VENDOR-ASSURANCE.md).
 
