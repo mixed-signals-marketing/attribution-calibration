@@ -28,6 +28,17 @@ One iOS app. One media partner. One test campaign. 30 days. **$7,500 fixed asses
 
 One website. One media partner. One test campaign. 30 days. **$5,000 fixed assessment fee**, plus the agreed media budget.
 
+## Exploration — YouTube and Connected TV Advertising
+
+| Offering | Media partners | Next step |
+|---|---|---|
+| BSO for YouTube Advertising | YouTube Ads | **Request Details** — coming soon |
+| BSO for Connected TV (CTV) | Amazon Ads, Roku, Samba TV, tvScientific | **Request Details** — coming soon |
+
+These are exploratory offerings. Commercial scope, pricing and implementation feasibility will be determined through customer discussions, subject to available platform capabilities and advertiser measurement data.
+
+Planned enquiry address: `sales@mixedsignals.marketing`. Email activation and enquiry link testing are in progress.
+
 ## The measurement problem
 
 An advertiser purchases media exposure to influence customer behavior. The customer independently determines whether, when and how to engage with a commercial product.
@@ -50,7 +61,7 @@ Attribution rules should reflect the observed relationship between the customer,
 | Reddit Ads | 7-day click, 1-day view |
 | CTV — Amazon Ads, Roku, Samba TV | 30-day view |
 
-These are illustrative windows, not verified platform defaults or a claim that every setting is available for every campaign. CTV is a future offering.
+These are illustrative windows, not verified platform defaults or a claim that every setting is available for every campaign. CTV is an exploratory offering.
 
 There is no single conversion window that fits all media partners and all product events.
 
