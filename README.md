@@ -51,10 +51,10 @@ Each customer segment has a distinct commercial proposition. Dedicated landing p
 | Offering | Focus |
 |---|---|
 | **BSO for Web** | B2B and web-only advertising; desktop web and mobile web conversion events — *In progress* |
-| **BSO for Android** | App installation and downstream conversion events |
+| [**BSO for Android**](advertiser-paid-media/android/README.md) | Google App Campaigns (UAC) — $5,000 BSO Starter Pack |
 | **BSO for iOS — Flagship Offering** | App attribution, SKAN, conversion event calibration and bid signal optimization |
 
-The dedicated web README and FAQ are in progress. The app offering currently uses the paid media documentation.
+The dedicated web README and FAQ are in progress. Android has a dedicated starter pack; the iOS offering currently uses the paid media documentation.
 
 ## Our measurement framework
 
