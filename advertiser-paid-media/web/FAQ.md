@@ -18,7 +18,7 @@ Yes. The commercial objective may be an agreed lead, qualified lead, customer ac
 
 ### What does the starter pack cost?
 
-The fixed Mixed Signals fee is **$5,000**. Planned test media expenditure is $15,000 ($500 per day for 30 days), paid directly to the selected advertising platform. Total planned engagement investment is **$20,000**.
+The fixed Mixed Signals fee is **$5,000**. An illustrative test media budget is $15,000 ($500 per day for 30 days), paid directly by the advertiser to the selected advertising platform. Illustrative total engagement investment is **$20,000**. The actual test budget is agreed following the historical performance and expenditure assessment.
 
 ### What do I receive?
 
