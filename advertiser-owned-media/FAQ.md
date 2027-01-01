@@ -1,6 +1,6 @@
 # FAQ | Advertiser — Owned Media
 
-This offering is a deliberate placeholder for a separate owned-media product. It is not a claim that the product is currently available. All questions below remain to be worked through.
+This offering is in development and is not a claim of current product availability. Its commercial direction is established; detailed scope and delivery remain to be finalized.
 
 **Status:** Working FAQ. Questions with settled response directions are answered below. Items marked **In progress** require further product, technical or commercial decisions.
 
@@ -10,11 +10,11 @@ This offering is a deliberate placeholder for a separate owned-media product. It
 
 ### What is the owned media offering?
 
-**In progress.**
+An independent assessment intended to identify opportunities to improve commercial conversions from existing lifecycle and owned media investment. Product delivery and scope are **in progress**.
 
 ### How will it differ from conversion rate optimization and paid media BSO?
 
-**In progress.**
+Owned media and paid media share an independent measurement foundation. Owned media recommendations address lifecycle communications and engagement configurations rather than advertising bids. Detailed delivery scope is **in progress**.
 
 ### Which CRM and lifecycle platforms will be supported, including Braze, HubSpot and Salesforce?
 
@@ -22,7 +22,7 @@ This offering is a deliberate placeholder for a separate owned-media product. It
 
 ### Will it cover email, push notifications, in-app messaging, SMS and WhatsApp?
 
-**In progress.**
+These are intended research and product areas; supported channels and integrations are **in progress**.
 
 ### Can it evaluate re-engagement, communication timing and event-dependent conversion windows?
 
