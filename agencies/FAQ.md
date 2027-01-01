@@ -34,7 +34,7 @@ Yes, subject to available authorized data and platform capabilities. We distingu
 
 ### Is your offering restricted to Google?
 
-No. The framework evaluates each media partner separately. Supported packaged offerings for specific partners and account configurations are **in progress**.
+No. The starter packs cover eligible Google, Apple Ads and social advertising partners according to the selected measurement environment. See the [Android](../advertiser-paid-media/android/README.md), [iOS](../advertiser-paid-media/ios/README.md) and [Web](../advertiser-paid-media/web/README.md) offerings. Specific availability depends on platform capabilities and data.
 
 ### Can BSO impact our client's active campaign learning phase?
 
@@ -42,7 +42,7 @@ The initial read-only analysis does not modify campaigns, settings or live event
 
 ### Can you work with our client on a test campaign?
 
-Where appropriate, an agreed test can validate recommendations. Test design, ownership, access, duration and rollback procedures are **in progress**.
+Yes. Each starter pack includes recommendations and monitoring for one approved dedicated 30-day test campaign, operated by the agency or advertiser. Test criteria, ownership, access and rollback procedures are agreed before live changes.
 
 ### Do you guarantee better performance or client retention?
 
@@ -52,11 +52,15 @@ No. We identify and quantify potential improvement opportunities. Commercial imp
 
 ### Can we purchase this as a productized engagement for multiple clients?
 
-**In progress.** Engagement scope, pricing by product or media partner, volume arrangements and data requirements must be finalized.
+Yes. Each standard starter pack covers one advertiser, one selected media partner and one dedicated test campaign. The fee is $5,000 for Android or Web, or $7,500 for iOS, plus $15,000 in planned test media spend. Private agency volume pricing is available for recurring client engagements or agreed volume commitments.
 
 ### Do you offer reseller, referral or white-label arrangements?
 
-**In progress.** These models are potential commercial options, not current contractual commitments.
+Agency partner pricing is available for recurring engagements or agreed volume commitments. The first assignment uses standard pricing. Resale, referral and white-label arrangements must be agreed privately before commissioning; no particular discount is promised publicly.
+
+### How do we request volume pricing?
+
+See [Agency volume pricing](README.md#agency-volume-pricing). The enquiry link will be activated once the business mailbox is tested. Commercial terms are agreed privately.
 
 ### How do we protect our agency's client relationship?
 
