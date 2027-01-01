@@ -10,6 +10,12 @@ Optimize bid signals for a lower cost per new customer (CPNC) and more efficient
 
 Our initial focus is Android and iOS app campaigns, with iOS as our flagship offering. A separate BSO for Web product is in development. The commercial objective is to identify opportunities to generate more valuable conversions within existing media investment.
 
+## Android BSO Starter Pack
+
+[**Google App Campaigns (UAC) — Android Starter Pack**](android/README.md)
+
+One Android app. One test campaign. 30 days. **$5,000 fixed assessment fee**, plus the agreed media budget.
+
 ## The measurement problem
 
 An advertiser purchases media exposure to influence customer behavior. The customer independently determines whether, when and how to engage with a commercial product.
