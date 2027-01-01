@@ -6,7 +6,49 @@
 
 **You optimize your clients' campaigns. We help you optimize their bid signals.**
 
-Mixed Signals is developing a dedicated offering for small and medium-sized advertising agencies managing app marketing campaigns.
+Mixed Signals offers a dedicated starter pack for small and medium-sized advertising agencies managing app and web advertising campaigns.
+
+## Agency BSO Starter Pack
+
+| Component | Scope |
+|---|---|
+| Participating advertiser | One agency client |
+| Media partner | One |
+| Measurement environment | Android, iOS or Web |
+| Test campaign | One dedicated test campaign |
+| Data sharing | Relevant historical and test campaign data through the advertiser's existing MMP or web measurement stack |
+| Test campaign duration | 30 days |
+| Daily media budget | $500 |
+| Planned media spend | $15,000, separate from the Mixed Signals fee |
+
+| Starter pack | Mixed Signals fee | Total planned engagement investment |
+|---|---:|---:|
+| Android or Web | **$5,000** | $20,000 |
+| iOS | **$7,500** | $22,500 |
+
+### Commercial deliverables
+
+- Independent historical client campaign assessment.
+- Bid signal optimization recommendations.
+- Commercial performance projections.
+- Test campaign configuration recommendations.
+- Weekly performance monitoring.
+- Client-ready final commercial performance report, including new customer acquisition and CPA or CPNC as applicable.
+- Campaign scaling recommendations based on validated findings.
+
+### Risk mitigation
+
+The agency retains the client relationship, media buying and campaign management responsibilities. Use one dedicated approved test campaign without disrupting existing production campaigns or infrastructure. Mixed Signals delivers independent analysis and recommendations; the agency or authorized advertiser operates the test. Results must be commercially validated.
+
+### Next step
+
+Select the participating client, media partner and measurement environment; confirm authorized data availability and test campaign scope.
+
+### Agency volume pricing
+
+Agency partner pricing is available for recurring client engagements or agreed volume commitments. The first assignment is charged at the standard starter pack fee. Any volume pricing, resale or referral arrangement is agreed privately; agencies set their own client-facing prices.
+
+**Request Details** — coming soon. Planned enquiry address: `sales@mixedsignals.marketing`; email activation and enquiry link testing are in progress.
 
 ## The commercial opportunity
 
@@ -28,7 +70,9 @@ The initial assessment is retrospective and does not modify live campaigns. Reco
 
 Mixed Signals does not purchase media, take over client campaign management or operate an advertising bidding system. Its role is complementary to the agency.
 
-Commercial terms, reseller or referral arrangements, white-label delivery, client ownership safeguards and reporting formats are **in progress**. No such arrangements are presumed to be available until agreed.
+The starter pack fees are published above. Reseller or referral arrangements, white-label delivery, client ownership safeguards, reporting formats and any volume discounts are agreed privately before commissioning.
+
+For clients in commerce or checkout media, see our exploratory [Commerce & Checkout Media offering](../publishers/README.md#exploration--commerce--checkout-media).
 
 See the [Agency FAQ](FAQ.md), [vendor assurance checklist](../VENDOR-ASSURANCE.md) and [main research repository](../README.md).
 
