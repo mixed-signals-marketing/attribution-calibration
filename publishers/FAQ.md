@@ -10,7 +10,7 @@ Bid Signal Optimization (BSO) for advertising platforms and independent measurem
 
 ### What does Mixed Signals offer advertising platforms?
 
-Independent research into observable commercial outcomes and the suitability of the conversion signals informing advertising optimization. Our proposed focus is app marketing.
+Independent assessment of observable commercial outcomes and conversion signals informing advertising optimization. The [Publisher BSO Starter Pack](README.md#publisher-bso-starter-pack) covers two participating advertisers across agreed Android, iOS or web measurement environments.
 
 ### Are you developing or replacing our prediction or ranking models?
 
@@ -60,7 +60,7 @@ No in the initial retrospective assessment. Implementation, testing, access and 
 
 ### Can you work with multiple participating advertisers?
 
-This is a proposed research and commercial engagement model. Participant scope, consent, data rights, anonymization, benchmarking and cross-advertiser reporting terms are **in progress**.
+Yes. The starter pack covers two participating advertisers, with one dedicated test campaign per advertiser. Participant consent, data rights, anonymization and cross-advertiser reporting terms must be agreed before work begins.
 
 ### How do you maintain independence?
 
@@ -72,7 +72,11 @@ See the [public research repository](../README.md). Proprietary production algor
 
 ### What are the commercial scope, pricing and partnership terms?
 
-**In progress.** Deliverables, access, effort, partnership arrangements and pricing will be agreed before commissioning.
+The fixed Publisher BSO Starter Pack fee is **$15,000**, covering two participating advertisers and two dedicated 30-day test campaigns. Planned media spend is $30,000 ($500 per day per campaign), separate from the fee. Combined planned engagement investment is $45,000. Access, campaign responsibilities and engagement-specific terms are agreed before commissioning.
+
+### Do you support commerce and checkout media?
+
+This is an exploratory offering for businesses monetizing shopper audiences. Scope, feasibility and pricing are in development. See [Commerce & Checkout Media](README.md#exploration--commerce--checkout-media).
 
 ### How are advertiser data, publisher data and confidential information protected?
 
