@@ -55,6 +55,6 @@ Performance projections are not guarantees. Commercial results are evaluated aga
 
 Confirm the Android app, commercial objective, data availability, test budget and engagement scope.
 
-[Paid media offering](../README.md) · [Paid media FAQ](../FAQ.md) · [Research and methodology](../../README.md)
+[Android Starter Pack FAQ](FAQ.md) · [Paid media offering](../README.md) · [General paid media FAQ](../FAQ.md) · [Research and methodology](../../README.md)
 
 Mixed Signals | mixedsignals.marketing
