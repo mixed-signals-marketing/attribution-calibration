@@ -10,7 +10,7 @@ Bid Signal Optimization (BSO) for app advertising.
 
 ### What is Bid Signal Optimization (BSO)?
 
-BSO independently evaluates the commercial accuracy, temporal relevance and frequency of conversion signals informing advertising prediction models. Its objective is to identify practical opportunities for improving conversions and acquisition efficiency. Independent attribution recalibration is the underlying methodology.
+BSO independently evaluates the measurement inputs informing advertising prediction models. Its objective is to identify practical opportunities for improving conversions and acquisition efficiency within existing media investment. Independent attribution recalibration is the underlying research foundation; the commercial assessment process is proprietary.
 
 ### How is BSO different from conversion rate optimization (CRO)?
 
@@ -18,7 +18,7 @@ CRO generally improves the customer experience and progression through a convers
 
 ### My media agency already takes care of bidding. Why do I need BSO?
 
-BSO complements the agency's campaign optimization. We independently evaluate which product events are commercially relevant, whether their timing aligns with existing measurement and optimization settings and whether observable outcomes match the advertiser's objectives.
+BSO complements the agency's campaign optimization. We independently evaluate whether existing measurement and optimization configurations can be improved to better support the advertiser's commercial objectives.
 
 ### Can I attach an MCP to my advertising and measurement systems and obtain the same results?
 
@@ -40,15 +40,15 @@ No. Incrementality and signal suitability are distinct measurement questions. Ap
 
 Identifying opportunities within the existing media budget is the objective of the initial analysis. More conversions at unchanged spend is a hypothesis to validate, not a guaranteed outcome.
 
-### Does BSO replace blended CAC reporting?
+### Does BSO replace blended CAC or CPNC reporting?
 
-No. Existing management reporting can be retained. We distinguish verified new customer acquisition from existing customer activity and examine their respective event timing and signal eligibility alongside the familiar blended KPI. Spend and conversion denominators must be defined consistently.
+No. Existing management reporting can be retained. We evaluate acquisition efficiency independently by media partner and measurement environment while distinguishing new customer acquisition from existing customer activity. Spend and conversion denominators must be defined consistently.
 
 ## Measurement, events and advertising partners
 
 ### What measurement windows do you evaluate?
 
-For each commercial product, product event and media partner, we evaluate the observed event-latency distribution against the applicable MMP attribution and advertising platform conversion or optimization configuration. Media interaction, first open or installation, and downstream product events have different originating timestamps. We document the applicable reference points before comparing windows.
+We evaluate relevant existing attribution and optimization configurations for the agreed commercial products, events and media partners. The assessment takes account of the different measurement reference points and platform capabilities. Detailed assessment methods and decision rules are proprietary.
 
 ### Do you use click-through and view-through attribution?
 
@@ -56,7 +56,7 @@ We evaluate them separately when the relevant data is available. Eligibility, co
 
 ### Do installs and downstream product events have the same role in optimization?
 
-No. An install, registration and first commercial transaction represent different stages. A high volume of installs does not establish an equally high volume of commercially relevant downstream signals. We assess observed counts, timing, event sequencing and applicable eligibility constraints.
+No. An install, registration and first commercial transaction represent different commercial outcomes. BSO assesses whether the existing optimization configuration is suitable for the advertiser's defined commercial objective.
 
 ### How do you account for new and existing customers?
 
@@ -130,7 +130,7 @@ We identify the available and potentially relevant optimization controls. Implem
 
 ### What do we receive from the initial assessment?
 
-The proposed deliverables are an event and media partner calibration matrix, a comparison of current versus independently recalibrated attribution eligibility, reconciled cohort reporting where possible, and prioritized recommendations. Final scope, sample reporting and acceptance criteria are **in progress**.
+The proposed deliverables include an independent commercial measurement assessment, prioritized recommendations for improvement, identified limitations and a validation plan where feasible. Final scope, sample reporting and acceptance criteria are **in progress**.
 
 ### Do you guarantee a conversion uplift?
 
