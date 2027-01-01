@@ -21,12 +21,14 @@ Independent measurement intelligence to inform advertising prediction models.
 | Measurement environment | Android, iOS or Web, as agreed |
 | Data sharing | Relevant historical and test campaign data through authorized existing measurement infrastructure |
 | Test campaign duration | 30 days |
-| Daily media budget | $500 per test campaign |
-| Combined planned media spend | $30,000 |
+| Illustrative daily media budget | $500 per test campaign |
+| Illustrative combined media spend | $30,000 |
 | **Mixed Signals starter pack fee** | **$15,000** |
-| **Combined planned engagement investment** | **$45,000** |
+| **Illustrative combined engagement investment** | **$45,000** |
 
 Media expenditure is separate from the Mixed Signals fee. Media funding and payment arrangements are agreed with the publisher and participating advertisers.
+
+The $500 daily media budget is illustrative. Actual test campaign budgets are agreed following assessment of historical media expenditure, commercial conversion performance, applicable CPA or CPNC and the media partner's recommended conversion volumes. The fixed Mixed Signals fee remains unchanged for the agreed starter pack scope.
 
 ### Commercial deliverables
 
