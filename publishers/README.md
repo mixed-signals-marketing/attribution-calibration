@@ -5,7 +5,9 @@
 
 *Powered by independent attribution recalibration.*
 
-**Improve the commercial relevance of conversion signals that inform advertising prediction models.**
+**Help advertisers achieve better commercial outcomes from their existing advertising investment.**
+
+Independent measurement intelligence to inform advertising prediction models.
 
 ## The measurement opportunity
 
@@ -32,21 +34,15 @@ The objective is to establish whether improvements in platform optimization metr
 
 ### 02 — Bid Signal Optimization
 
-Independent evaluation of conversion signals and their potential implications for advertising prediction and optimization models.
+Independent evaluation of the measurement inputs informing advertising prediction and optimization models.
 
-- Conversion event latency.
-- Upstream and downstream event dependencies.
-- Conversion observation windows.
-- Suitability of product events as optimization signals.
-- Alignment between conversion signals and commercial objectives.
+- Alignment between optimization objectives and advertiser commercial outcomes.
+- Identification of opportunities to improve existing measurement configurations.
+- Independent recommendations and commercial performance validation with participating advertisers.
 
-Our research hypothesis:
+Measurement intelligence is not simply additional attributed or organic conversion data. It is commercially relevant measurement insight.
 
-**The quality of advertising optimization depends, in part, on the commercial accuracy, temporal relevance and frequency of the conversion signals used to train its prediction models.**
-
-Measurement intelligence is not simply additional attributed or organic conversion data. It includes the measured relationship between product event timing, signal eligibility and the commercial outcome that the advertiser seeks.
-
-An independent comparison of advertiser-side product event windows, MMP attribution configurations and platform-specific conversion and optimization windows can identify potential signal suitability and timing gaps. Platform-level implementation and its effect on predictions require evaluation with the platform and participating advertisers.
+Mixed Signals applies a proprietary assessment process. Platform-level implementation and its effect on commercial performance require evaluation with the platform and participating advertisers.
 
 Attribution calibration and prediction model calibration are distinct measurement problems.
 
