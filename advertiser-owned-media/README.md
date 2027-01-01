@@ -6,6 +6,27 @@
 
 A dedicated commercial offering in development for CRM and lifecycle marketing teams. It shares the independent measurement foundation of paid media BSO, with recommendations tailored to the engagement and communication capabilities of each owned media platform.
 
+## CRM and owned media attribution windows
+
+**Are your existing attribution windows optimal for your commercial product and conversion events?**
+
+| Channel | Illustrative attribution windows |
+|---|---|
+| Email | 12-day click, 7-day view |
+| SMS | 12-day click, 7-day view |
+| Push notifications | 12-day click, 7-day view |
+
+### Organic and direct attribution
+
+| Channel | Illustrative attribution windows |
+|---|---|
+| Organic media | 24-day click, 7-day view |
+| Direct / unattributed | Sliding window of attribution |
+
+These are illustrative measurement windows, not platform defaults. View-based attribution depends on observable exposure data. Organic and direct traffic are included for comparison, rather than classified as CRM campaigns.
+
+There is no single conversion window that fits all owned media channels and all product events.
+
 ## Scope to be developed
 
 - CRM and lifecycle platforms, including email campaigns.
