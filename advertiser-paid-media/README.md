@@ -64,6 +64,8 @@ A downstream conversion cannot qualify through a mandatory upstream event that h
 
 Independent assessment of the conversion signals informing advertising optimization and opportunities to improve commercial performance.
 
+Does your selected conversion event generate sufficient volume to meet the media partner's minimum or recommended conversion event count for effective bid optimization?
+
 - Evaluate existing measurement and advertising configurations using our proprietary assessment process.
 - Identify commercially relevant optimization opportunities for each media partner and measurement environment.
 - Recommend feasible improvements, subject to platform capabilities and empirical validation.
