@@ -18,7 +18,7 @@ No. Mixed Signals is an independent measurement offering. We do not purchase med
 
 ### We already optimize bids, creatives, audiences and budgets. What is different here?
 
-BSO evaluates product event timing, commercial relevance and eligibility under the existing MMP and media platform configurations. It complements rather than replaces campaign optimization.
+BSO independently evaluates existing measurement inputs and optimization configurations against the advertiser's commercial objectives. It complements rather than replaces campaign optimization.
 
 ### Can you work with our existing measurement partners?
 
@@ -30,7 +30,7 @@ Not in the initial retrospective assessment. We evaluate existing data and setti
 
 ### Can you support both new and existing customer conversion goals?
 
-The framework distinguishes the commercial meaning and timing of product events such as sign-up, sign-in, first transaction and repeat transaction where the data permits. Existing KPIs can be preserved while the underlying signals are evaluated.
+Yes, subject to available authorized data and platform capabilities. We distinguish new customer acquisition and existing customer outcomes. Existing KPIs can be preserved while the underlying measurement configurations are evaluated.
 
 ### Is your offering restricted to Google?
 
