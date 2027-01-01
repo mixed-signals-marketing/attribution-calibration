@@ -50,11 +50,9 @@ Confirm participating advertisers, commercial objectives, measurement environmen
 
 ## Exploration — Commerce & Checkout Media
 
-**Improve commercial conversions from your existing shopper audience.**
+[**BSO for Commerce & Checkout Media**](../commerce-checkout-media/README.md) · [FAQ](../commerce-checkout-media/FAQ.md)
 
-An exploratory offering for retailers, marketplaces, payment platforms and checkout advertising networks. Scope, pricing and implementation feasibility will be defined through customer discussions.
-
-**Request Details** — coming soon. Planned enquiry address: `sales@mixedsignals.marketing`; email activation and enquiry link testing are in progress.
+An exploratory offering for businesses monetizing shopper audiences. See the dedicated offering for Request Details.
 
 ## The measurement opportunity
 
