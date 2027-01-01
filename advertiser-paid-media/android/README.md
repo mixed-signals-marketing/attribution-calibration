@@ -25,12 +25,14 @@ Select one advertising platform per starter pack. Social platform eligibility is
 | Scope | One Android app, one media partner, one dedicated test campaign |
 | Data sharing | Historical and test campaign data sharing through the advertiser's MMP |
 | Test campaign duration | 30 days |
-| Daily media budget | $500 |
-| Total planned test media spend | $15,000 |
+| Illustrative daily media budget | $500 |
+| Illustrative test media spend (30 days) | $15,000 |
 | **Mixed Signals starter pack fee** | **$5,000** |
-| **Total planned engagement investment** | **$20,000** |
+| **Illustrative total engagement investment** | **$20,000** |
 
 Media expenditure is paid directly by the advertiser to the advertising platform. The test budget may be allocated from the advertiser's existing media investment, subject to approval.
+
+The $500 daily media budget is illustrative. Actual test campaign budgets are agreed following assessment of historical media expenditure, commercial conversion performance, applicable CPA or CPNC and the media partner's recommended conversion volumes. The fixed Mixed Signals fee remains unchanged for the agreed starter pack scope.
 
 ## Commercial deliverables
 
@@ -41,6 +43,8 @@ Media expenditure is paid directly by the advertiser to the advertising platform
 - Weekly test campaign performance monitoring.
 - Final new customer acquisition and cost per new customer (CPNC) evaluation.
 - Campaign scaling recommendations based on validated results.
+
+[View the sample BSO commercial report](SAMPLE-REPORT.md) — synthetic example, not actual client results.
 
 ## Data sharing and existing infrastructure
 
