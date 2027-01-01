@@ -18,13 +18,15 @@ Mixed Signals offers a dedicated starter pack for small and medium-sized adverti
 | Test campaign | One dedicated test campaign |
 | Data sharing | Relevant historical and test campaign data through the advertiser's existing MMP or web measurement stack |
 | Test campaign duration | 30 days |
-| Daily media budget | $500 |
-| Planned media spend | $15,000, separate from the Mixed Signals fee |
+| Illustrative daily media budget | $500 |
+| Illustrative media spend | $15,000, separate from the Mixed Signals fee |
 
-| Starter pack | Mixed Signals fee | Total planned engagement investment |
+| Starter pack | Mixed Signals fee | Illustrative total engagement investment |
 |---|---:|---:|
 | Android or Web | **$5,000** | $20,000 |
 | iOS | **$7,500** | $22,500 |
+
+The $500 daily media budget is illustrative. Actual test campaign budgets are agreed following assessment of historical media expenditure, commercial conversion performance, applicable CPA or CPNC and the media partner's recommended conversion volumes. The fixed Mixed Signals fee remains unchanged for the agreed starter pack scope.
 
 ### Commercial deliverables
 
