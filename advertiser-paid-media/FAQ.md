@@ -134,7 +134,7 @@ We identify the available and potentially relevant optimization controls. Implem
 
 ### What do we receive from the initial assessment?
 
-The proposed deliverables include an independent commercial measurement assessment, prioritized recommendations for improvement, identified limitations and a validation plan where feasible. Final scope, sample reporting and acceptance criteria are **in progress**.
+The proposed deliverables include an independent commercial measurement assessment, prioritized recommendations for improvement, identified limitations and a validation plan where feasible. See the [sample BSO commercial report](android/SAMPLE-REPORT.md) for an illustrated deliverable. Sample figures are synthetic; actual acceptance criteria and scope are agreed before commissioning.
 
 ### Do you guarantee a conversion uplift?
 
@@ -142,7 +142,7 @@ No. Retrospective analysis may quantify an opportunity; only subsequent implemen
 
 ### How long does an engagement take, and what does it cost?
 
-The [Android Starter Pack](android/README.md) is $5,000, the [iOS Starter Pack](ios/README.md) is $7,500, and the [Web Starter Pack](web/README.md) is $5,000. Each includes a 30-day test campaign assessment with a planned separate media budget of $15,000. Data prerequisites, historical assessment duration and engagement-specific terms are agreed before work begins.
+The [Android Starter Pack](android/README.md) is $5,000, the [iOS Starter Pack](ios/README.md) is $7,500, and the [Web Starter Pack](web/README.md) is $5,000. Each includes a 30-day test campaign assessment with an illustrative separate media budget of $15,000, agreed in practice after the historical performance and expenditure assessment. Data prerequisites, historical assessment duration and engagement-specific terms are agreed before work begins.
 
 ### Are you an agency or part of an agency umbrella?
 
