@@ -116,7 +116,7 @@ Evaluating whether improvements in advertising optimization translate into incre
 | 07 | [Rolling Cohorts](research/07-rolling-cohorts.md) |
 | 08 | [Attribution Deconstruction](research/08-attribution-deconstruction.md) |
 | 09 | [**Bid Signal Optimization**](research/09-bid-signal-optimization.md) |
-| 10 | Bidding Performance Auditing — In progress |
+| 10 | [Independent Bidding Performance Auditing](research/10-bidding-performance-auditing.md) |
 | 11 | Validation and Limitations — In progress |
 
 ## Research methodology and validation
