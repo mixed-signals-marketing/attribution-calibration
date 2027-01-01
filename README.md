@@ -51,8 +51,8 @@ Each customer segment has a distinct commercial proposition. Dedicated landing p
 | Offering | Focus |
 |---|---|
 | **BSO for Web** | B2B and web-only advertising; desktop web and mobile web conversion events — *In progress* |
-| [**BSO for Android**](advertiser-paid-media/android/README.md) | Google App Campaigns (UAC) — $5,000 BSO Starter Pack |
-| [**BSO for iOS — Flagship Offering**](advertiser-paid-media/ios/README.md) | Google App Campaigns (UAC) or Apple Search Ads — $7,500 BSO Starter Pack |
+| [**BSO for Android**](advertiser-paid-media/android/README.md) | Google App Campaigns (UAC) or Social App Advertising — $5,000 BSO Starter Pack |
+| [**BSO for iOS — Flagship Offering**](advertiser-paid-media/ios/README.md) | Google App Campaigns (UAC), Apple Search Ads or Social App Advertising — $7,500 BSO Starter Pack |
 
 The dedicated web README and FAQ are in progress. Android and iOS have dedicated starter packs.
 
