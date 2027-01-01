@@ -9,6 +9,53 @@
 
 Independent measurement intelligence to inform advertising prediction models.
 
+## Publisher BSO Starter Pack
+
+**Help your advertisers scale more efficiently through enhanced conversion signals.**
+
+| Component | Scope |
+|---|---|
+| Advertising platform | One publisher |
+| Participating advertisers | Two |
+| Test campaigns | One dedicated test campaign per advertiser |
+| Measurement environment | Android, iOS or Web, as agreed |
+| Data sharing | Relevant historical and test campaign data through authorized existing measurement infrastructure |
+| Test campaign duration | 30 days |
+| Daily media budget | $500 per test campaign |
+| Combined planned media spend | $30,000 |
+| **Mixed Signals starter pack fee** | **$15,000** |
+| **Combined planned engagement investment** | **$45,000** |
+
+Media expenditure is separate from the Mixed Signals fee. Media funding and payment arrangements are agreed with the publisher and participating advertisers.
+
+### Commercial deliverables
+
+- Independent historical performance assessment for each participating advertiser.
+- Advertiser-specific bid signal optimization recommendations.
+- Commercial performance projections.
+- Test campaign configuration recommendations.
+- Weekly performance monitoring.
+- Comparative commercial performance report, subject to agreed data rights and confidentiality.
+- Publisher-specific recommendations for enhancing the conversion signals used in advertising optimization.
+
+### Risk mitigation
+
+Validate recommendations through dedicated, approved test campaigns using existing infrastructure. No changes to proprietary prediction-model logic or existing production campaigns are included. Advertisers and authorized platform teams retain campaign implementation and management responsibilities. Projections are not guarantees; actual commercial improvements require validation.
+
+### Next step
+
+**Publisher BSO Starter Pack — $15,000**
+
+Confirm participating advertisers, commercial objectives, measurement environments, authorized data availability and test campaign scope.
+
+## Exploration — Commerce & Checkout Media
+
+**Improve commercial conversions from your existing shopper audience.**
+
+An exploratory offering for retailers, marketplaces, payment platforms and checkout advertising networks. Scope, pricing and implementation feasibility will be defined through customer discussions.
+
+**Request Details** — coming soon. Planned enquiry address: `sales@mixedsignals.marketing`; email activation and enquiry link testing are in progress.
+
 ## The measurement opportunity
 
 Advertising platforms serve advertisers across multiple industries, commercial products and customer journeys.
