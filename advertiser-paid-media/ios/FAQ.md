@@ -6,7 +6,7 @@
 
 ### Which advertising platform is covered?
 
-Google App Campaigns (UAC) or Apple Search Ads. Select one media partner for the engagement. The pack covers one iOS app and one dedicated test campaign, focused on new customer acquisition.
+Google App Campaigns (UAC) or Apple Search Ads, or a social advertising platform such as Meta Ads, TikTok Ads, Snapchat Ads, Reddit Ads or Pinterest Ads. Select one eligible media partner per engagement. The pack covers one iOS app and one dedicated test campaign, focused on new customer acquisition. Availability depends on the platform's app campaign capabilities and MMP data.
 
 ### What does the starter pack cost?
 
