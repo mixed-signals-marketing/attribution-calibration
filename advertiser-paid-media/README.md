@@ -41,6 +41,12 @@ Advertisers interested in shopper and checkout audiences can also explore [Comme
 
 Planned enquiry address: `sales@mixedsignals.marketing`. Email activation and enquiry link testing are in progress.
 
+## Sample commercial deliverable
+
+[View the sample BSO commercial report](android/SAMPLE-REPORT.md), including the new versus existing customer conversion comparison and illustrative media CPNC. Synthetic example, not actual client results.
+
+The $500 daily media budget is illustrative. Actual test campaign budgets are agreed following assessment of historical media expenditure, commercial conversion performance, applicable CPA or CPNC and the media partner's recommended conversion volumes. The fixed Mixed Signals fee remains unchanged for the agreed starter pack scope.
+
 ## The measurement problem
 
 An advertiser purchases media exposure to influence customer behavior. The customer independently determines whether, when and how to engage with a commercial product.
