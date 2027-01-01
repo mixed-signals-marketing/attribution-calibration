@@ -1,6 +1,6 @@
 # FAQ | Advertiser — Paid Media
 
-Bid Signal Optimization (BSO) for app advertising.
+Bid Signal Optimization (BSO) for app and web advertising.
 
 **Status:** Working FAQ. Questions with settled response directions are answered below. Items marked **In progress** require further product, technical or commercial decisions.
 
@@ -68,11 +68,15 @@ Not as part of the retrospective assessment. Audience suppression and attributio
 
 ### Do you support Android and iOS app campaigns?
 
-Mobile app advertising across Android and iOS is the initial focus. Feasibility depends on the advertiser's event records, measurement configuration and platform data availability.
+Yes. See the [Android Starter Packs](android/README.md) and [iOS Starter Packs](ios/README.md). Feasibility depends on event records, measurement configuration and platform data availability.
+
+### Do you support desktop web, mobile device web and gaming devices web?
+
+Yes, subject to identifiable device types and sufficient measurement data. See the [Web Starter Pack](web/README.md).
 
 ### Do you support Google, Meta and other advertising partners?
 
-The framework evaluates each media partner separately. Platform-specific supported configurations, packaged scope and delivery terms are **in progress**. We do not assume that every platform exposes or permits the same controls.
+Yes. See the dedicated [Android](android/README.md), [iOS](ios/README.md) and [Web](web/README.md) starter packs for platform options. Each engagement covers one selected platform and depends on its available optimization controls and measurement data.
 
 ### My campaigns use only social media. Can you still help?
 
@@ -122,7 +126,7 @@ No. The initial assessment is retrospective and read-only; it does not change bi
 
 ### Will you conduct a test campaign?
 
-Where feasible, recommendations should be validated through an appropriately designed and advertiser-approved test. Test criteria, duration, monitoring and rollback responsibilities must be agreed before any live changes. The packaged test engagement is **in progress**.
+Where feasible, recommendations should be validated through an appropriately designed and advertiser-approved test. Test criteria, duration, monitoring and rollback responsibilities must be agreed before any live changes. The standard starter packs define one dedicated 30-day test campaign.
 
 ### Can advertising platforms act on your recommendations?
 
@@ -138,7 +142,7 @@ No. Retrospective analysis may quantify an opportunity; only subsequent implemen
 
 ### How long does an engagement take, and what does it cost?
 
-**In progress.** Product packages, pricing, data prerequisites and delivery commitments will be defined before engagement.
+The [Android Starter Pack](android/README.md) is $5,000, the [iOS Starter Pack](ios/README.md) is $7,500, and the [Web Starter Pack](web/README.md) is $5,000. Each includes a 30-day test campaign assessment with a planned separate media budget of $15,000. Data prerequisites, historical assessment duration and engagement-specific terms are agreed before work begins.
 
 ### Are you an agency or part of an agency umbrella?
 
