@@ -10,7 +10,7 @@ Google App Campaigns (UAC) or Apple Search Ads, or a social advertising platform
 
 ### What does the starter pack cost?
 
-The fixed Mixed Signals fee is **$7,500**. The planned test media budget is $15,000 ($500 per day for 30 days), paid directly by the advertiser to the advertising platform. Total planned engagement investment is **$22,500**.
+The fixed Mixed Signals fee is **$7,500**. An illustrative test media budget is $15,000 ($500 per day for 30 days), paid directly by the advertiser to the selected advertising platform. Illustrative total engagement investment is **$22,500**. The actual test budget is agreed following the historical performance and expenditure assessment.
 
 ### What do I receive?
 
