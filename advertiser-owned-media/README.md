@@ -66,6 +66,8 @@ There is no single conversion window that fits all owned media channels and all 
 
 Any third-party messaging charges remain separate under the advertiser's existing agreements.
 
+**Data processing environment:** The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](../VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment).
+
 ### Required data sharing
 
 The advertiser must share historical and test campaign communication, attribution and commercial conversion data through the existing CRM, CEM and measurement stack. Required records include campaign and message identifiers, timestamped sends and delivery records, clicks, observed impressions or exposures where available, and timestamped commercial conversion events, with authorized identifiers for reconciliation. Data access, coverage and privacy requirements are agreed before the engagement.
