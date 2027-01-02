@@ -2,7 +2,7 @@
 
 Bid Signal Optimization (BSO) for small and medium-sized advertising agencies.
 
-**Status:** Working FAQ. Questions with settled response directions are answered below. Items marked **In progress** require further product, technical or commercial decisions.
+Scope and data prerequisites are confirmed for each engagement before commissioning.
 
 [Offering overview](README.md) · [Research repository](../README.md) · [Vendor assurance](../VENDOR-ASSURANCE.md)
 
@@ -60,19 +60,19 @@ Agency partner pricing is available for recurring engagements or agreed volume c
 
 ### How do we request volume pricing?
 
-See [Agency volume pricing](README.md#agency-volume-pricing). The enquiry link will be activated once the business mailbox is tested. Commercial terms are agreed privately.
+See [Agency volume pricing](README.md#agency-volume-pricing). Request a discussion of client volume, delivery scope and commercial terms. Terms are agreed privately.
 
 ### How do we protect our agency's client relationship?
 
-**In progress.** Direct client contact, client ownership, confidentiality, presentation of findings and non-solicitation terms need to be explicitly agreed. The offering does not include media buying or taking over campaign management.
+The agency retains its client relationship and campaign management. Direct client contact, confidentiality, presentation of findings and non-solicitation terms are agreed privately in the engagement contract. The offering does not include media buying or taking over campaign management.
 
 ### Can reports be shared or branded for our clients?
 
-**In progress.** Reporting format, delivery workflow, branding rights and permitted distribution need to be defined.
+White-label reporting can be discussed as part of an agency engagement. Reporting format, delivery workflow, branding rights and permitted distribution must be agreed in writing before commissioning; it is not assumed in the standard scope.
 
 ### Do you need administrator access to the advertising account?
 
-The initial objective is a read-only assessment using authorized records. Exact access prerequisites and alternatives are **in progress**; live administrative changes are outside the initial scope.
+The initial objective is a read-only assessment using authorized records. Access prerequisites are confirmed with the advertiser during scoping; authorized read-only exports or client workspace access can be used. Live administrative changes are outside the initial scope.
 
 ### What happens when an advertiser, agency or publisher is unable to supply the required data?
 
@@ -80,7 +80,7 @@ The available scope and limitations must be documented. Insufficient evidence is
 
 ### What are the vendor risk, privacy, consent and data-sharing arrangements?
 
-**In progress.** See the [shared vendor assurance checklist](../VENDOR-ASSURANCE.md). Appropriate advertiser authorization and agreed data-handling arrangements are prerequisites to data sharing.
+Our six standard vendor assurance documents are prepared and reviewed copies can be shared with authorized prospective clients. Client-specific assessments, signed agreements and verification of the selected environment are required before receiving data. See the [Vendor Assurance Framework](../VENDOR-ASSURANCE.md). Appropriate advertiser authorization is required for agency client data.
 
 ### Where can we review the methodology?
 
