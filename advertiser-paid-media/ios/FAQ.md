@@ -20,6 +20,10 @@ Historical performance assessment, independent bid signal optimization recommend
 
 Yes, subject to advertiser approval. The test budget may be allocated from existing media investment.
 
+### Can we choose where our data is processed?
+
+The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](../../VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment). The fixed assessment fee is unchanged; any published illustrative totals exclude this optional charge.
+
 ## Data sharing and infrastructure
 
 ### What data do I need to share?
