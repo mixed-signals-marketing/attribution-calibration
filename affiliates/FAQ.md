@@ -28,10 +28,10 @@ No. Conversion eligibility depends on advertiser rules and verified outcomes. Ac
 
 ### What are the deliverables, pricing and engagement terms?
 
-**In progress.** Scope, data requirements, validation approach and commercial terms are to be agreed with participating parties.
+This is an exploratory offering. Scope, data requirements, validation approach and pricing are agreed with participating parties after a scoping discussion.
 
 ### How can we request details?
 
-The business enquiry link will be activated when the mailbox is tested. See the [affiliate offering overview](README.md#next-step).
+See the [affiliate offering overview](README.md#next-step) and request a commercial scoping discussion.
 
 Mixed Signals | mixedsignals.marketing
