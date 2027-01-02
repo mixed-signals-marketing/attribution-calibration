@@ -2,7 +2,7 @@
 
 Bid Signal Optimization (BSO) for advertising platforms and independent measurement partnerships.
 
-**Status:** Working FAQ. Questions with settled response directions are answered below. Items marked **In progress** require further product, technical or commercial decisions.
+Scope and data prerequisites are confirmed for each engagement before commissioning.
 
 [Offering overview](README.md) · [Research repository](../README.md) · [Vendor assurance](../VENDOR-ASSURANCE.md)
 
@@ -30,7 +30,7 @@ Different events and products may have different commercial dependencies and con
 
 ### Can you evaluate both self-reporting and non-self-reporting networks?
 
-The framework is media partner-specific and is not restricted to either class. Data accessibility, attribution integration and implementation capability determine feasibility. Specific partner packages are **in progress**.
+The framework is media partner-specific and is not restricted to either class. Data accessibility, attribution integration and implementation capability determine feasibility. The Publisher Starter Pack is scoped to one selected platform and two participating advertisers, subject to that feasibility review.
 
 ### Do you evaluate installation and subsequent in-app events?
 
@@ -38,7 +38,7 @@ Yes, subject to the available authorized data. Install or first-open signals and
 
 ### Do you support Android and iOS, including SKAN?
 
-App marketing is the initial research focus. Available iOS and Android measurement capabilities and privacy constraints must be documented. Platform-specific implementation coverage is **in progress**.
+Yes. The Publisher Starter Pack covers agreed Android, iOS or web measurement environments, subject to available event records, privacy constraints and platform capabilities.
 
 ## Independent performance auditing and collaboration
 
@@ -76,11 +76,11 @@ The fixed Publisher BSO Starter Pack fee is **$15,000**, covering two participat
 
 ### Do you support commerce and checkout media?
 
-This is an exploratory offering for businesses monetizing shopper audiences. Scope, feasibility and pricing are in development. See [Commerce & Checkout Media](../commerce-checkout-media/README.md).
+This is an exploratory offering for businesses monetizing shopper audiences. Scope, feasibility and pricing are established through a customer-specific scoping discussion. See [Commerce & Checkout Media](../commerce-checkout-media/README.md).
 
 ### How are advertiser data, publisher data and confidential information protected?
 
-**In progress.** Data-sharing arrangements, privacy and vendor assessments, data handling and AI usage must be agreed before any client data is exchanged. See the [vendor assurance checklist](../VENDOR-ASSURANCE.md).
+Our six standard vendor assurance documents are prepared and reviewed copies can be shared with authorized prospective clients. Client-specific assessments, signed agreements and verification of the selected environment are required before receiving data. See the [Vendor Assurance Framework](../VENDOR-ASSURANCE.md).
 
 ### Can we choose where our data is processed?
 
