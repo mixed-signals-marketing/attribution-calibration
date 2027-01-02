@@ -116,7 +116,7 @@ We first evaluate existing events and measurement settings. If additional event 
 
 ### We do not use paid media. Is BSO relevant to us?
 
-Please refer to our [Advertiser — Owned Media offering](../advertiser-owned-media/README.md), which is in progress.
+Please refer to our [Advertiser — Owned Media offering](../advertiser-owned-media/README.md). The $5,000 starter pack focuses on improving commercial conversions from existing lifecycle communications.
 
 ## Engagement, testing and risk
 
