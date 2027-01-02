@@ -1,6 +1,6 @@
 # Vendor assurance and data governance
 
-**Status: Proposed vendor assurance framework and commercial processing options defined. Implementation, evidence and client-specific agreements remain in progress. This is not a completed assessment, certification or assertion that controls are operational.**
+**Vendor assurance documentation — Version 1.0. All six standard templates are prepared and available to authorized prospective customers. Client-specific approvals, signed agreements and security verification are completed as part of onboarding. This is not a certification or a representation that a particular client's controls have been verified.**
 
 This common resource applies to all four Mixed Signals offerings:
 
@@ -24,16 +24,16 @@ The optional managed-environment fee is separate from the fixed Starter Pack ass
 
 ## Vendor assurance documentation
 
-| Deliverable | Proposed coverage | Status |
+| Deliverable | Coverage | Documentation |
 |---|---|---|
-| Vendor Risk Assessment (VRA) | Service inventory, read-only assessment, access and subcontractors, continuity, risks and controls | Preparation in progress |
-| Privacy Risk Assessment (PRA) | Purpose, minimum necessary fields, pseudonymized identity reconciliation, consent, privacy risks and mitigations | Preparation in progress |
-| Data sharing and processing agreements | Authorized sources, permitted uses, responsibilities, confidentiality, incident notification, processing and offboarding terms | Client-specific review required |
-| Data security policy | Approved environment, access controls, encryption, environment separation, incident response, retention and deletion | Implementation and verification required |
-| AI and confidentiality policy | Approved tools, human review, confidential data restrictions, client data ownership and intellectual property | Preparation in progress |
-| Statement of Work (SOW) | Fixed fee, processing option, data prerequisites, test scope, responsibilities, deliverables and acceptance criteria | Client-specific review required |
+| Vendor Risk Assessment (VRA) | Service inventory, read-only assessment, access and subcontractors, continuity, risks and controls | Template prepared |
+| Privacy Risk Assessment (PRA) | Purpose, minimum necessary fields, pseudonymized identity reconciliation, consent, privacy risks and mitigations | Template prepared |
+| Data sharing and processing agreements | Authorized sources, permitted uses, responsibilities, confidentiality, incident notification, processing and offboarding terms | Template prepared; client-specific review |
+| Data security policy | Approved environment, access controls, encryption, environment separation, incident response, retention and deletion | Policy prepared; environment verification at onboarding |
+| AI and confidentiality policy | Approved tools, human review, confidential data restrictions, client data ownership and intellectual property | Template prepared |
+| Statement of Work (SOW) | Fixed fee, processing option, data prerequisites, test scope, responsibilities, deliverables and acceptance criteria | Template prepared; client-specific review |
 
-Detailed questionnaires, agreements, security evidence and client-specific assessments will be prepared and maintained privately, not in this public repository.
+The six standard documents are maintained in a separate private Mixed Signals repository. Reviewed copies can be provided to authorized prospective customers. Client-specific assessments, signed agreements and confidential evidence are maintained separately.
 
 ### Data minimization and permitted use
 
@@ -49,23 +49,23 @@ Client data must not be sold or reused for another client. It must not be publis
 
 The Statement of Work identifies the agreed scope, historical data period, processing environment, test duration, fixed assessment fee, any additional infrastructure fee and separate media or messaging costs. The initial assessment is read-only. The advertiser or authorized agency or platform team operates any approved test campaign. Acceptance criteria cover delivery of the agreed assessment, recommendations, test evaluation and final report, rather than guaranteeing conversion uplift.
 
-## Preparation checklist
+## Engagement onboarding checklist
 
-| Workstream | Documentation or decision required | Status |
+| Workstream | Documentation or decision required | Checkpoint |
 |---|---|---|
-| Privacy risk assessment (PRA) | Data categories, purposes, identity resolution, privacy risks and mitigations | In progress |
-| Vendor risk assessment (VRA) | Vendor questionnaire, service inventory, risks and controls | In progress |
-| Data sharing and processing | Data-sharing agreement, data processing agreement where applicable, roles and authorized uses | In progress |
-| Consent and preferences | Consent obligations, permissions, opt-outs and permitted identifier use | In progress |
-| Data minimization | Required fields, aggregation, pseudonymization and exclusions | In progress |
-| CDP and media partner audience matching | Authorized identity relationships, audience match-rate definitions, suppression coverage, unmatched identities and restrictions on audience data sharing | In progress |
-| Access | Read-only extraction and transfer process, access authorization, least-privilege model | In progress |
-| Data security | Storage, encryption, credential and access management, incident response | In progress |
-| Retention and deletion | Retention periods, deletion process, client offboarding and confirmation | In progress |
-| Subprocessors and AI | Tool and subprocessor inventory, permitted data use, model inputs, human review and disclosure | In progress |
-| Confidentiality and IP | Mutual confidentiality, client data ownership, use restrictions and deliverable rights | In progress |
-| Client approval and testing | Authorization, change control, campaign risk and implementation responsibilities | In progress |
-| Client-facing documentation | Reviewed PRA/VRA materials and data governance responses to share where appropriate | In progress |
+| Privacy risk assessment (PRA) | Data categories, purposes, identity resolution, privacy risks and mitigations | Complete client PRA |
+| Vendor risk assessment (VRA) | Vendor questionnaire, service inventory, risks and controls | Complete client VRA |
+| Data sharing and processing | Data-sharing agreement, data processing agreement where applicable, roles and authorized uses | Approve and sign required agreements |
+| Consent and preferences | Consent obligations, permissions, opt-outs and permitted identifier use | Confirm authorized use |
+| Data minimization | Required fields, aggregation, pseudonymization and exclusions | Approve minimum field list |
+| CDP and media partner audience matching | Authorized identity relationships, audience match-rate definitions, suppression coverage, unmatched identities and restrictions on audience data sharing | Confirm permitted linkage and report definitions |
+| Access | Read-only extraction and transfer process, access authorization, least-privilege model | Authorize and verify access |
+| Data security | Storage, encryption, credential and access management, incident response | Verify selected environment |
+| Retention and deletion | Retention periods, deletion process, client offboarding and confirmation | Agree retention and record offboarding |
+| Subprocessors and AI | Tool and subprocessor inventory, permitted data use, model inputs, human review and disclosure | Approve provider and tool inventory |
+| Confidentiality and IP | Mutual confidentiality, client data ownership, use restrictions and deliverable rights | Agree contract terms |
+| Client approval and testing | Authorization, change control, campaign risk and implementation responsibilities | Approve SOW and test plan |
+| Client-facing documentation | Reviewed PRA/VRA materials and data governance responses to share where appropriate | Share reviewed copies with authorized client |
 
 ## CDP audience and identity data
 
@@ -73,7 +73,7 @@ Use aggregate audience match-rate and suppression reports wherever sufficient. E
 
 Do not assume access to an advertising platform's internal identity matrix. Match-rate reports must be interpreted according to the media partner's reporting units and matching definitions. Any audience upload, expansion or suppression-list change requires separate advertiser authorization and is not part of the read-only Starter Pack assessment.
 
-These are preparation requirements, not a representation that the controls are already implemented.
+These are mandatory engagement requirements. Verify applicable controls and obtain authorization before receiving client data.
 
 No confidential advertiser, publisher, agency or employer data is published in the public research repository. See the [research disclosure boundaries](DISCLOSURE.md) and [licensing policy](LICENSE.md).
 
