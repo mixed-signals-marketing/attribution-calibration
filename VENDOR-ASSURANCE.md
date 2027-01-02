@@ -20,6 +20,7 @@ The agreed scope, appropriate authorization and data-handling arrangements must 
 | Data sharing and processing | Data-sharing agreement, data processing agreement where applicable, roles and authorized uses | In progress |
 | Consent and preferences | Consent obligations, permissions, opt-outs and permitted identifier use | In progress |
 | Data minimization | Required fields, aggregation, pseudonymization and exclusions | In progress |
+| CDP and media partner audience matching | Authorized identity relationships, audience match-rate definitions, suppression coverage, unmatched identities and restrictions on audience data sharing | In progress |
 | Access | Read-only extraction and transfer process, access authorization, least-privilege model | In progress |
 | Data security | Storage, encryption, credential and access management, incident response | In progress |
 | Retention and deletion | Retention periods, deletion process, client offboarding and confirmation | In progress |
@@ -27,6 +28,14 @@ The agreed scope, appropriate authorization and data-handling arrangements must 
 | Confidentiality and IP | Mutual confidentiality, client data ownership, use restrictions and deliverable rights | In progress |
 | Client approval and testing | Authorization, change control, campaign risk and implementation responsibilities | In progress |
 | Client-facing documentation | Reviewed PRA/VRA materials and data governance responses to share where appropriate | In progress |
+
+## CDP audience and identity data
+
+Use aggregate audience match-rate and suppression reports wherever sufficient. Establish the permitted purpose, scope and authorization for any necessary customer-level identity reconciliation, including access to CDP-derived identifiers and advertiser commercial history. Minimize identity fields, avoid unnecessary transfers of direct identifiers, and agree on secure access, processing, retention and deletion before any client data is shared.
+
+Do not assume access to an advertising platform's internal identity matrix. Match-rate reports must be interpreted according to the media partner's reporting units and matching definitions. Any audience upload, expansion or suppression-list change requires separate advertiser authorization and is not part of the read-only Starter Pack assessment.
+
+These are preparation requirements, not a representation that the controls are already implemented.
 
 No confidential advertiser, publisher, agency or employer data is published in the public research repository. See the [research disclosure boundaries](DISCLOSURE.md) and [licensing policy](LICENSE.md).
 
