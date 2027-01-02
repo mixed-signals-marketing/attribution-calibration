@@ -80,7 +80,7 @@ The advertiser receives a final assessment and scaling recommendations based on 
 
 ### Do you support AI agent interactions and ChatGPT advertising?
 
-Agentic Web Measurement and BSO for ChatGPT Advertising are separate exploratory offerings. Commercial scope, implementation feasibility and pricing are in development. Request details enquiries will open when our business email is activated.
+Agentic Web Measurement and BSO for ChatGPT Advertising are separate exploratory offerings. Request details to discuss commercial scope, implementation feasibility and pricing; each is assessed individually.
 
 For other measurement, privacy and implementation questions, see the [General Paid Media FAQ](../FAQ.md).
 
