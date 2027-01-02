@@ -33,9 +33,7 @@ The offering is exploratory. Commercial scope, test design, pricing and delivery
 
 ## Next step
 
-**Request Details** — coming soon.
-
-Planned enquiry address: `sales@mixedsignals.marketing`. Email activation and enquiry link testing are in progress.
+**Request Details** — discuss scope and commercial terms with Mixed Signals.
 
 [Affiliate FAQ](FAQ.md) · [Main research repository](../README.md) · [Vendor assurance checklist](../VENDOR-ASSURANCE.md)
 
