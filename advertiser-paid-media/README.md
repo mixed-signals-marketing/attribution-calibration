@@ -28,6 +28,8 @@ One iOS app. One media partner. One test campaign. 30 days. **$7,500 fixed asses
 
 One website. One media partner. One test campaign. 30 days. **$5,000 fixed assessment fee**, plus the agreed media budget.
 
+**Data processing environment:** The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](../VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment).
+
 ## Exploration — YouTube and Connected TV Advertising
 
 | Offering | Media partners | Next step |
