@@ -62,6 +62,12 @@ No. An install, registration and first commercial transaction represent differen
 
 We evaluate product event definitions and, where supported by authorized records, distinguish genuinely new customers from repeat or reactivated customers. Sign-up and sign-in, first transaction and repeat transaction are distinct analytical events where the product supports those distinctions.
 
+### Why do acquisition campaigns attract existing customers despite CDP audience suppression?
+
+The advertiser's CDP identity matrix and the advertising platform's identity matrix are not identical. An existing-customer suppression audience may only partially match the media partner's recognized identities. Unmatched customers may remain eligible for acquisition advertising; a successful match does not necessarily guarantee suppression across all inventory.
+
+Audience match rates should be evaluated using the platform's actual reporting definitions. BSO distinguishes verified new customer conversions from existing customer activity using authorized commercial records where available. A blended CPA across both groups is not the same as CPNC, the campaign media expenditure per verified new customer.
+
 ### Will you change our existing customer suppression lists?
 
 Not as part of the retrospective assessment. Audience suppression and attribution eligibility are different problems. We assess observed event outcomes without assuming that suppression eliminates all existing customer exposure.
