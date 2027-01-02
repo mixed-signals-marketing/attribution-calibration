@@ -30,6 +30,8 @@ Media expenditure is separate from the Mixed Signals fee. Media funding and paym
 
 The $500 daily media budget is illustrative. Actual test campaign budgets are agreed following assessment of historical media expenditure, commercial conversion performance, applicable CPA or CPNC and the media partner's recommended conversion volumes. The fixed Mixed Signals fee remains unchanged for the agreed starter pack scope.
 
+**Data processing environment:** The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](../VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment). Illustrative engagement totals exclude this optional fee.
+
 ### Commercial deliverables
 
 - Independent historical performance assessment for each participating advertiser.
