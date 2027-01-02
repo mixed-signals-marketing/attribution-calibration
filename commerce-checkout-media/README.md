@@ -33,9 +33,7 @@ This is an exploratory offering. Commercial scope, data prerequisites, pricing a
 
 ## Next step
 
-**Request Details** — coming soon.
-
-Planned enquiry address: `sales@mixedsignals.marketing`. Email activation and enquiry link testing are in progress.
+**Request Details** — discuss scope and commercial terms with Mixed Signals.
 
 [Commerce & Checkout Media FAQ](FAQ.md) · [Publisher offering](../publishers/README.md) · [Main research repository](../README.md) · [Vendor assurance checklist](../VENDOR-ASSURANCE.md)
 
