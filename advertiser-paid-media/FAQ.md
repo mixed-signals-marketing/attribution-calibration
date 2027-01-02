@@ -162,6 +162,10 @@ Replacement is not the objective. We start by evaluating information already ava
 
 The [public research repository](../README.md) explains the principles of independent attribution recalibration, event dependencies, cohort reconciliation and signal evaluation. Production algorithms and proprietary implementation details remain outside the public repository.
 
+### Can we choose where our data is processed?
+
+The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](../VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment). The fixed assessment fee is unchanged; any published illustrative totals exclude this optional charge.
+
 ## Data governance and vendor assurance
 
 ### Do you use AI, and how much of the analysis is AI-assisted?
