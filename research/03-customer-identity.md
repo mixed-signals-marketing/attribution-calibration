@@ -10,6 +10,7 @@
 - [3.4 — The continuity of customer identity](#34--the-continuity-of-customer-identity)
 - [3.5 — Customer identity and conversion identity](#35--customer-identity-and-conversion-identity)
 - [3.6 — Customer identity and advertising optimization](#36--customer-identity-and-advertising-optimization)
+  - [CDP identity matching and audience suppression](#cdp-identity-matching-and-audience-suppression)
 - [3.7 — The measurement ecosystem as a unified source of commercial intelligence](#37--the-measurement-ecosystem-as-a-unified-source-of-commercial-intelligence)
 - [3.8 — Conversion rate optimization across paid, organic and owned media](#38--conversion-rate-optimization-across-paid,-organic-and-owned-media)
 - [3.9 — Reverse-engineering commercial outcomes through event chronology](#39--reverse-engineering-commercial-outcomes-through-event-chronology)
@@ -121,6 +122,27 @@ The actual effect on advertising optimization depends on how the platform uses t
 An event may be technically implemented correctly, transmitted successfully and received by the advertising platform while still representing an incorrectly classified commercial outcome.
 
 **Campaign optimization should extend beyond changing what the customer sees to evaluating what the advertising platform learns.**
+
+### CDP identity matching and audience suppression
+
+The advertiser's CDP identity matrix and the advertising platform's identity matrix are not identical. The CDP may reconcile SSO IDs, email addresses, telephone numbers, permitted device identifiers and commercial history. The media partner maintains its own user and device identities.
+
+When an advertiser submits an existing-customer suppression audience, the media partner may match only part of that audience. Match rates vary with the available identifiers, consent, data quality and platform matching rules.
+
+| Illustrative suppression audience | Unique customers |
+|---|---:|
+| Customers submitted | 1 million |
+| Customers matched | 700,000 |
+| Customers unmatched | 300,000 |
+| Match rate | 70% |
+
+This hypothetical example assumes comparable customer-level counts. Actual match-rate denominators and reporting units must be verified with each media partner.
+
+Unmatched customers may remain eligible for acquisition advertising. A successful match does not itself guarantee effective suppression across all campaign inventory, and an unmatched customer is not necessarily exposed to an advertisement.
+
+**Audience suppression is a preventive mechanism, not proof of new customer acquisition.**
+
+The advertiser must independently reconcile commercial conversion events with its authorized customer history. Audience matching, suppression eligibility and conversion classification are distinct measurement requirements.
 
 ## 3.7 — The measurement ecosystem as a unified source of commercial intelligence
 
