@@ -34,14 +34,12 @@ One website. One media partner. One test campaign. 30 days. **$5,000 fixed asses
 
 | Offering | Media partners | Next step |
 |---|---|---|
-| BSO for YouTube Advertising | YouTube Ads | **Request Details** — coming soon |
-| BSO for Connected TV (CTV) | Amazon Ads, Roku, Samba TV, tvScientific | **Request Details** — coming soon |
+| BSO for YouTube Advertising | YouTube Ads | **Request Details** |
+| BSO for Connected TV (CTV) | Amazon Ads, Roku, Samba TV, tvScientific | **Request Details** |
 
 These are exploratory offerings. Commercial scope, pricing and implementation feasibility will be determined through customer discussions, subject to available platform capabilities and advertiser measurement data.
 
 Advertisers interested in shopper and checkout audiences can also explore [Commerce & Checkout Media](../commerce-checkout-media/README.md).
-
-Planned enquiry address: `sales@mixedsignals.marketing`. Email activation and enquiry link testing are in progress.
 
 ## Sample commercial deliverable
 
