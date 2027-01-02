@@ -2,7 +2,7 @@
 
 **Optimize your sends. Improve commercial conversions.**
 
-**Status:** Working FAQ. Items marked **In progress** require further product, technical or commercial decisions.
+Scope and data prerequisites are confirmed for each engagement before commissioning.
 
 [Offering overview](README.md) · [Research repository](../README.md) · [Vendor assurance](../VENDOR-ASSURANCE.md)
 
@@ -86,6 +86,6 @@ Consent, communication preferences and opt-outs must be respected. Data access, 
 
 ### Do you have data sharing agreements, a privacy risk assessment (PRA) and a vendor risk assessment (VRA)?
 
-**In progress.** See the [shared vendor assurance checklist](../VENDOR-ASSURANCE.md).
+Our six standard vendor assurance documents are prepared and reviewed copies can be shared with authorized prospective clients. Client-specific assessments, signed agreements and verification of the selected environment are required before receiving data. See the [Vendor Assurance Framework](../VENDOR-ASSURANCE.md).
 
 Mixed Signals | mixedsignals.marketing
