@@ -82,4 +82,8 @@ This is an exploratory offering for businesses monetizing shopper audiences. Sco
 
 **In progress.** Data-sharing arrangements, privacy and vendor assessments, data handling and AI usage must be agreed before any client data is exchanged. See the [vendor assurance checklist](../VENDOR-ASSURANCE.md).
 
+### Can we choose where our data is processed?
+
+The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](../VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment). The fixed assessment fee is unchanged; any published illustrative totals exclude this optional charge.
+
 Mixed Signals | mixedsignals.marketing
