@@ -38,7 +38,7 @@ Advertising optimization should extend beyond changing what the customer sees to
 |---|---|---|---|
 | B2B and web-only advertisers | [BSO for Web](advertiser-paid-media/web/README.md) | Improve web conversions and acquisition efficiency | [FAQ](advertiser-paid-media/web/FAQ.md) |
 | App advertisers | [BSO for Apps](advertiser-paid-media/README.md) | Improve in-app conversions and CPA | [FAQ](advertiser-paid-media/FAQ.md) |
-| Owned media teams | [Owned Media Optimization](advertiser-owned-media/README.md) — *In progress* | Improve commercial conversions from lifecycle communications | [FAQ](advertiser-owned-media/FAQ.md) |
+| Owned media teams | [Owned Media Optimization — $5,000 Starter Pack](advertiser-owned-media/README.md) | Optimize your sends and improve commercial conversions | [FAQ](advertiser-owned-media/FAQ.md) |
 | Publishers and advertising platforms | [BSO for Publishers — $15,000 Starter Pack](publishers/README.md) | Enhance conversion signals for advertising prediction models | [FAQ](publishers/FAQ.md) |
 | Advertising agencies | [BSO for Agencies — $5,000 / $7,500 Starter Packs](agencies/README.md) | Improve client campaign optimization and scaling | [FAQ](agencies/FAQ.md) |
 | Affiliate networks and affiliate partners | [Affiliate Conversion Optimization](affiliates/README.md) — *Exploratory* | Improve eligible, commissionable conversions | [FAQ](affiliates/FAQ.md) |
