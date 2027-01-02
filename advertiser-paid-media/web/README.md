@@ -86,12 +86,10 @@ Confirm the website, selected media partner, commercial objective, data availabi
 
 | Offering | Focus | Next step |
 |---|---|---|
-| Agentic Web Measurement | AI agent interactions, AI-referred website visits and commercial conversions | **Request Details** — coming soon |
-| BSO for ChatGPT Advertising | Advertising attribution and bid signal optimization, subject to available platform capabilities | **Request Details** — coming soon |
+| Agentic Web Measurement | AI agent interactions, AI-referred website visits and commercial conversions | **Request Details** |
+| BSO for ChatGPT Advertising | Advertising attribution and bid signal optimization, subject to available platform capabilities | **Request Details** |
 
-These are exploratory offerings. Scope, availability and pricing are in development.
-
-Planned enquiry address: `sales@mixedsignals.marketing`. Email activation and enquiry link testing are in progress.
+These are exploratory offerings. Commercial scope, availability and pricing are confirmed through a customer-specific scoping discussion.
 
 [Web Starter Pack FAQ](FAQ.md) · [Paid media offering](../README.md) · [Research and methodology](../../README.md)
 
