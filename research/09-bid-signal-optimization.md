@@ -12,6 +12,7 @@ Advertising platforms continuously optimize their prediction models. Advertisers
 - [9.2 — Conversion window optimization](#92--conversion-window-optimization)
 - [9.3 — Measurement data to measurement intelligence](#93--measurement-data-to-measurement-intelligence)
 - [9.4 — Commercial conversion improvement](#94--commercial-conversion-improvement)
+  - [Blended CPA versus cost per new customer](#blended-cpa-versus-cost-per-new-customer)
 - [9.5 — Efficient advertising scaling](#95--efficient-advertising-scaling)
 
 ## 9.1 — Bid Signal Optimization
@@ -66,6 +67,27 @@ Consider an illustrative annual paid search campaign.
 *Hypothetical commercial scenario, not a forecast or guaranteed outcome. Actual improvement requires implementation and validation.*
 
 The objective of Bid Signal Optimization is to identify and validate opportunities for commercial improvement before recommending additional media investment.
+
+### Blended CPA versus cost per new customer
+
+Incomplete identity matching between the advertiser's CDP and the media partner may allow existing customers to remain eligible for new customer acquisition campaigns. See [Chapter 03 — CDP identity matching and audience suppression](03-customer-identity.md#cdp-identity-matching-and-audience-suppression).
+
+A campaign may therefore report a mixture of new and existing customer conversions.
+
+| Illustrative acquisition campaign | Result |
+|---|---:|
+| Media expenditure | $60,000 |
+| Verified new customer conversions | 600 |
+| Existing customer conversions | 900 |
+| Total conversions | 1,500 |
+| Blended CPA (all conversions) | $40 |
+| Cost per new customer (CPNC) | $100 |
+
+In this synthetic example, the counts represent distinct customers with one qualifying conversion each. Both cost metrics use the same campaign expenditure. The CPNC is media spend per verified new customer; it is not an allocation of incremental acquisition cost.
+
+**Campaigns targeting new customers should be evaluated against verified new customer acquisition, not a blended conversion count.**
+
+Advertisers may retain existing blended CPA or blended acquisition reporting while evaluating CPNC independently by media partner and measurement environment. BSO complements audience suppression by evaluating the commercial suitability of conversion signals; it does not replace CDP implementation or audience management.
 
 ## 9.5 — Efficient advertising scaling
 
