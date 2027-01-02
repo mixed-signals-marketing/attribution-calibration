@@ -1,10 +1,35 @@
 # Mixed Signals | Advertiser — Owned Media
 
-**Status: In progress — offering under development.**
+## OWNED MEDIA OPTIMIZATION
 
-**Improve commercial conversions from existing owned media investment.**
+**Optimize your sends. Improve commercial conversions.**
 
-A dedicated commercial offering in development for CRM and lifecycle marketing teams. It shares the independent measurement foundation of paid media BSO, with recommendations tailored to the engagement and communication capabilities of each owned media platform.
+Mixed Signals independently evaluates the effectiveness of existing lifecycle communications. The Customer Engagement Management (CEM) system determines send frequency and volume according to the advertiser's configured engagement rules. We identify opportunities to improve commercial conversion performance from those communications.
+
+## The commercial opportunity
+
+**Do more sends necessarily generate more commercial conversions?**
+
+Evaluate whether your existing communication and attribution configurations are optimal for your commercial product and conversion events.
+
+| | Existing campaign | Illustrative optimized campaign |
+|---|---:|---:|
+| Monthly sends | 1 million | 1 million |
+| Commercial conversions | 10,000 | 11,000 |
+| Additional sends | — | 0 |
+| Conversion improvement | — | 10% |
+
+Illustrative figures only; not a client result or guaranteed uplift.
+
+## Channels and platforms
+
+- Email
+- Push notifications
+- SMS
+- WhatsApp
+- In-app messaging
+
+The assessment uses the advertiser's existing CRM and CEM platforms, including Braze, Salesforce, HubSpot and other commercially available systems, subject to authorized data availability and platform capabilities.
 
 ## CRM and owned media attribution windows
 
@@ -27,15 +52,40 @@ These are illustrative measurement windows, not platform defaults. View-based at
 
 There is no single conversion window that fits all owned media channels and all product events.
 
-## Scope to be developed
+## Owned Media Starter Pack — $5,000
 
-- CRM and lifecycle platforms, including email campaigns.
-- App push notifications and in-app messaging.
-- SMS and WhatsApp communications.
-- Independent evaluation of lifecycle communications and commercial outcomes.
-- Identification of opportunities to improve conversion performance and resource efficiency.
+| Scope | Included |
+|---|---|
+| Professional fee | **$5,000 USD** |
+| CEM platform | One |
+| Communications channel | One |
+| Commercial conversion objective | One |
+| Test campaign | One dedicated 30-day test |
+| Send volume and frequency | Agreed following the historical assessment |
+| Data sharing | Historical and test campaign data through the existing CRM, CEM and measurement stack |
 
-The methodology, product name, commercial deliverables, supported integrations, implementation approach and pricing for owned media have not yet been finalized. No availability or performance claims are made.
+Any third-party messaging charges remain separate under the advertiser's existing agreements.
+
+### Required data sharing
+
+The advertiser must share historical and test campaign communication, attribution and commercial conversion data through the existing CRM, CEM and measurement stack. Required records include campaign and message identifiers, timestamped sends and delivery records, clicks, observed impressions or exposures where available, and timestamped commercial conversion events, with authorized identifiers for reconciliation. Data access, coverage and privacy requirements are agreed before the engagement.
+
+### Commercial deliverables
+
+- Historical owned media performance assessment.
+- Independent evaluation of attribution configurations.
+- Communication optimization recommendations.
+- Projected commercial improvement and test configuration recommendations.
+- Weekly test campaign performance monitoring.
+- Final evaluation of commercial conversion performance and send efficiency.
+
+### Risk mitigation
+
+- Validate recommendations through one agreed test campaign using the advertiser's existing CRM, CEM and measurement infrastructure.
+- The advertiser or its authorized agency operates the approved test. Existing production journeys and customer communication programs outside the agreed test remain unchanged.
+- Respect consent, communication preferences, opt-outs and applicable data-sharing requirements.
+- The assessment may also identify opportunities to improve OneLink, OpenLink and UTM-tagged URL creation for more accurate click attribution, along with associated impression and delivery measurement where supported.
+- Commercial improvement is subject to validation. No conversion uplift is guaranteed.
 
 See the [Owned Media FAQ](FAQ.md), [vendor assurance checklist](../VENDOR-ASSURANCE.md) and [main research repository](../README.md).
 
