@@ -133,9 +133,11 @@ Statistical association is not proof of causality. Insufficient evidence is a va
 
 ## Vendor assurance
 
-Our shared [Vendor Assurance and Data Governance Checklist](VENDOR-ASSURANCE.md) covers privacy, vendor risk, data processing, consent, confidentiality and AI usage.
+Our shared [Vendor Assurance and Data Governance Checklist](VENDOR-ASSURANCE.md) covers vendor and privacy risk, data agreements, security, AI and confidentiality, and statements of work.
 
-*In progress.*
+**Data processing environment:** The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment).
+
+*Control implementation, evidence and client-specific agreements remain in progress.*
 
 ## Intellectual Property and Licensing
 
