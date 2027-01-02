@@ -52,7 +52,7 @@ Select the participating client, media partner and measurement environment; conf
 
 Agency partner pricing is available for recurring client engagements or agreed volume commitments. The first assignment is charged at the standard starter pack fee. Any volume pricing, resale or referral arrangement is agreed privately; agencies set their own client-facing prices.
 
-**Request Details** — coming soon. Planned enquiry address: `sales@mixedsignals.marketing`; email activation and enquiry link testing are in progress.
+**Request Details** — discuss scope and commercial terms with Mixed Signals.
 
 ## The commercial opportunity
 
