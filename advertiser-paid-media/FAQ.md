@@ -2,7 +2,7 @@
 
 Bid Signal Optimization (BSO) for app and web advertising.
 
-**Status:** Working FAQ. Questions with settled response directions are answered below. Items marked **In progress** require further product, technical or commercial decisions.
+Scope and data prerequisites are confirmed for each engagement before commissioning.
 
 [Offering overview](README.md) · [Research repository](../README.md) · [Vendor assurance](../VENDOR-ASSURANCE.md)
 
@@ -90,31 +90,31 @@ The analytical framework does not require Google or any particular platform. We 
 
 ### My campaigns are web-to-app. Can you help?
 
-**In progress.** We need to define the scope for web-to-app journeys, interaction and installation clocks, identity linkage, consent and required event coverage.
+Web-to-app campaigns are assessed individually. Feasibility requires authorized web interaction and app installation/event records, sufficient linkage, consistent measurement clocks and consent. Scope is agreed before commissioning.
 
 ### We have not implemented an MMP SDK. Can we use BSO?
 
-**In progress.** An existing MMP is not assumed to be the only possible measurement source. Feasibility requirements for alternative app event and attribution records need to be defined.
+An MMP is not mandatory if an authorized alternative provides sufficient app event, installation or first-open and media attribution records. We confirm coverage and feasibility before commissioning; integration or instrumentation work is separately scoped.
 
 ### We only use Firebase, not an MMP. Can you help?
 
-**In progress.** Event definitions, installation or first-open references, available media attribution and export coverage need individual evaluation.
+Firebase may be a suitable data source where its event definitions, installation or first-open records, media attribution and export coverage support the agreed objective. We verify feasibility from the client's available records before commissioning.
 
 ### We only use Supabase, not an MMP. Can you help?
 
-**In progress.** The availability of media interaction, app event, commercial outcome and identity records must be assessed; a backend event store alone does not establish advertising attribution.
+Supabase may provide relevant backend event and commercial outcome records. Media attribution and permitted identity linkage must also be available from authorized sources. We confirm coverage before commissioning; a backend event store alone does not establish advertising attribution.
 
 ### Do you account for SKAdNetwork (SKAN) and iOS privacy constraints?
 
-SKAN and other iOS measurement constraints must be accounted for, including available event detail, aggregation and reporting limitations. Platform- and implementation-specific handling is **in progress**.
+Yes. The iOS assessment accounts for available SKAN and other permitted iOS measurement records, aggregation, reporting limitations and observation timing. We verify actual platform and implementation coverage before commissioning and do not reconstruct unavailable identity-level records.
 
 ### What happens during app version upgrades or MMP SDK updates?
 
-We investigate measurement continuity and changes to event definitions or transmission before comparing cohorts. The upgrade-specific monitoring and recalibration process is **in progress**.
+We investigate measurement continuity and changes to event definitions or transmission before comparing cohorts. Segment affected app or SDK versions where identifiable and agree any required recalibration or test observation extension with the client.
 
 ### What happens during Android or iOS platform upgrades?
 
-We consider changes to data availability, identity continuity and relevant measurement mechanisms. The ongoing upgrade and compatibility policy is **in progress**.
+We review changes to data availability, identity continuity and relevant measurement mechanisms, segment platform versions where identifiable and document limitations. Recalibrate where the observed data supports it; new engineering is separately scoped.
 
 ### Will we need to re-engineer our events?
 
@@ -170,14 +170,14 @@ The client chooses its own authorized infrastructure (no additional Mixed Signal
 
 ### Do you use AI, and how much of the analysis is AI-assisted?
 
-**In progress.** Tool usage, human review, permitted data handling and disclosure will be defined and agreed before client work.
+AI may assist software development, documentation or analysis. Confidential client data may not be submitted to external AI tools without explicit authorization, and client data may not be used for model training. Commercial results require human review and empirical validation. Our AI and Confidentiality Policy is available to authorized clients.
 
 ### Do you have data sharing agreements, a privacy risk assessment (PRA) and a vendor risk assessment (VRA)?
 
-**In progress.** These are tracked in the [shared vendor assurance checklist](../VENDOR-ASSURANCE.md). No completed agreement, risk assessment, certification or security control is claimed by this FAQ.
+Our six standard vendor assurance documents are prepared and reviewed copies can be shared with authorized prospective clients. Client-specific assessments, signed agreements and verification of the selected environment are required before receiving data. See the [Vendor Assurance Framework](../VENDOR-ASSURANCE.md).
 
 ### How will consent, data access, processing, retention and deletion be handled?
 
-**In progress.** Data access and processing requirements, limitations and contractual responsibilities must be reviewed and agreed before client data is shared. See the [vendor assurance checklist](../VENDOR-ASSURANCE.md).
+We agree the authorized purpose, permitted fields, consent and preferences, processing environment, access and retention/deletion schedule before data sharing. See the [Vendor Assurance Framework](../VENDOR-ASSURANCE.md).
 
 Mixed Signals | mixedsignals.marketing
