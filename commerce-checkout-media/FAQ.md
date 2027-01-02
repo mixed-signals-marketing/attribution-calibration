@@ -32,10 +32,10 @@ No. Potential improvements require feasible implementation and suitable validati
 
 ### What are the deliverables, pricing and engagement terms?
 
-**In progress.** Commercial scope, data access, validation approach and pricing will be established through customer discussions.
+This is an exploratory offering. Commercial scope, data access, validation approach and pricing are established through a customer-specific scoping discussion.
 
 ### How can we request details?
 
-The business enquiry link will be activated after testing the mailbox. See the [offering overview](README.md#next-step).
+See the [offering overview](README.md#next-step) and request a commercial scoping discussion.
 
 Mixed Signals | mixedsignals.marketing
