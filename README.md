@@ -137,7 +137,7 @@ Our shared [Vendor Assurance and Data Governance Checklist](VENDOR-ASSURANCE.md)
 
 **Data processing environment:** The client chooses its own authorized infrastructure (no additional Mixed Signals infrastructure fee) or a Mixed Signals managed environment (**$1,000 USD per month extra**), subject to agreed data volumes, processing requirements, retention and verified security readiness. See [vendor assurance](VENDOR-ASSURANCE.md#client-choice-of-data-processing-environment).
 
-*Control implementation, evidence and client-specific agreements remain in progress.*
+**Six reusable vendor assurance templates are prepared:** VRA, PRA, DPA, Data Security Policy, AI and Confidentiality Policy, and Statement of Work. Reviewed copies are available to authorized prospective clients. Client-specific approvals, executed agreements and environment verification are onboarding requirements.
 
 ## Intellectual Property and Licensing
 
